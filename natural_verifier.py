@@ -20,6 +20,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 import joblib
+from problem_splits import grouped_split, problem_key, record_problem_provenance
 from sklearn.base import BaseEstimator, TransformerMixin
 from sklearn.decomposition import TruncatedSVD
 from sklearn.linear_model import LogisticRegression
@@ -407,6 +408,7 @@ def _split_summary(split: dict[str, list[dict[str, object]]]) -> dict[str, objec
         name: {
             "count": len(items),
             "example_ids": [item["example_id"] for item in items],
+            "problem_keys": sorted({problem_key(item['problem']) for item in items}),
             "error_type_counts": dict(Counter(str(item["error_type"]) for item in items)),
         }
         for name, items in split.items()
@@ -451,7 +453,7 @@ def run_comparison(
     primary_split: dict[str, object] | None = None
     saved_models: dict[str, NaturalErrorVerifier] = {}
     for seed in seeds:
-        split = stratified_example_split(examples, seed)
+        split = grouped_split(examples, seed)
         if seed == seeds[0]:
             primary_split = _split_summary(split)
         trained = {
@@ -464,6 +466,8 @@ def run_comparison(
         }
         if seed == seeds[0]:
             saved_models = trained
+            for verifier in trained.values():
+                record_problem_provenance(verifier, split)
         for name, verifier in trained.items():
             per_seed[name].append(
                 {
@@ -559,8 +563,8 @@ def run_comparison(
         "systems": systems,
         "limitations": [
             "Training uses 39 reviewed model-generated traces. One unreadable trace is excluded.",
-            "Each development and test split contains one example of every class, so one split is unstable.",
-            "Means are across five stratified splits. They are not a large-benchmark result.",
+            "All generations of a whitespace-normalized problem stay in one partition. Each partition covers every observed class.",
+            "Means are across five problem-grouped splits of the same small dataset; these are not independent benchmark trials.",
             "The synthetic TF-IDF model is not retrained here. Its earlier perfect score was on eight synthetic examples.",
             "The stronger representation is truncated SVD over the same TF-IDF features, not a pretrained language-model encoder.",
             "Reference answers, sampling correctness, annotation notes, and recovery actions are not features.",
@@ -586,7 +590,7 @@ def main() -> None:
     args = parser.parse_args()
     report, models = run_comparison()
     for name, verifier in models.items():
-        joblib.dump(verifier, MODEL_PATHS[name])
+        joblib.dump(verifier, MODEL_PATHS[name].with_name(MODEL_PATHS[name].stem + '_grouped.joblib'))
     args.report.write_text(
         json.dumps(_round_numbers(report), indent=2, ensure_ascii=True) + "\n",
         encoding="utf-8",

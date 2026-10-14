@@ -35,6 +35,7 @@ from natural_error_dataset import (
     load_supplemental_equation_traces,
 )
 from natural_verifier import _inference_trace
+from problem_splits import grouped_split, record_problem_provenance
 
 
 PROJECT_DIR = Path(__file__).resolve().parent
@@ -198,11 +199,12 @@ def run_comparison(
     primary_details: dict[str, dict[str, object]] = {}
     saved_model: Pipeline | None = None
     for seed in seeds:
-        split = stratified_action_split(examples, seed)
+        split = grouped_split(examples, seed, label='recovery_action')
         expected = [str(item["recovery_action"]) for item in split["test"]]
         router = fit_router(split["train"], seed)
         if seed == seeds[0]:
             saved_model = router
+            record_problem_provenance(router, split)
         predictions = {
             "always_global_regeneration": _constant_predictions(ALWAYS_GLOBAL, len(expected)),
             "always_local_repair": _constant_predictions(ALWAYS_LOCAL, len(expected)),

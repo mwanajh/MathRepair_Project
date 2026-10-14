@@ -11,10 +11,12 @@ from __future__ import annotations
 
 import argparse
 import json
+import time
 from datetime import datetime, timezone
 from pathlib import Path
 
 import joblib
+from problem_splits import problem_key, require_unseen_problems
 
 from error_category_analysis import ERROR_CATEGORIES, MINIMUM_CASES_FOR_A_STRATEGY
 from error_taxonomy import VALID_NO_REPAIR
@@ -125,6 +127,11 @@ def apply_policy(
 ) -> dict[str, object]:
     """Repair one trace, then let the gate decide whether it may replace."""
     action = choose_action(policy, prediction, routed_action)
+    started = time.perf_counter()
+    model_calls = int(action in {'GLOBAL_REGENERATE', 'LOCAL_REPAIR', 'BACKTRACK', 'REPLAN'})
+    metadata_attribute = 'last_metadata' if action == 'GLOBAL_REGENERATE' else 'last_repair_metadata'
+    if model_calls:
+        setattr(model, metadata_attribute, {})
     nodes = trace_nodes(problem, steps)
     initial_answer = extract_final_answer(steps, "")
     initial_correct = answers_equivalent(reference_answer, initial_answer)
@@ -149,7 +156,16 @@ def apply_policy(
             final_steps = candidate
     final_answer = extract_final_answer(final_steps, "")
     candidate_answer = extract_final_answer(candidate, "") if candidate else ""
+    metadata = dict(getattr(model, metadata_attribute, {})) if model_calls else {}
+    cost_known = not model_calls or all(key in metadata for key in ('prompt_eval_count', 'eval_count'))
     return {
+        'additional_model_calls': model_calls,
+        'additional_prompt_tokens': int(metadata['prompt_eval_count']) if model_calls and cost_known else (0 if not model_calls else None),
+        'additional_output_tokens': int(metadata['eval_count']) if model_calls and cost_known else (0 if not model_calls else None),
+        'additional_tokens': int(metadata['prompt_eval_count']) + int(metadata['eval_count']) if model_calls and cost_known else (0 if not model_calls else None),
+        'cost_metadata_complete': cost_known,
+        'elapsed_seconds': round(time.perf_counter() - started, 6),
+        'generation_metadata': metadata,
         "policy": policy,
         "action": action,
         "repair_attempted": action != "CONTINUE",
@@ -187,6 +203,10 @@ def summarize_policy(rows: list[dict[str, object]]) -> dict[str, object]:
     denominator = len(rows)
     return {
         "problem_count": denominator,
+        'additional_model_calls': sum(int(row.get('additional_model_calls', 0)) for row in rows),
+        'observed_additional_tokens': sum(int(row.get('additional_tokens') or 0) for row in rows),
+        'cost_metadata_complete': all(row.get('cost_metadata_complete', False) for row in completed),
+        'total_policy_elapsed_seconds': sum(float(row.get('elapsed_seconds', 0)) for row in rows),
         "completed_count": len(completed),
         "initial_answer_correct_count": correct_before,
         "initial_answer_accuracy": _rate(correct_before, denominator),
@@ -271,6 +291,8 @@ def run_comparison(
     model_factory,
 ) -> dict[str, object]:
     """Run the three policies on one frozen baseline."""
+    for component in (verifier, router):
+        require_unseen_problems(component, problems)
     rows: list[dict[str, object]] = []
     for index, problem_record in enumerate(problems):
         benchmark_id = str(problem_record["benchmark_id"])

@@ -159,10 +159,12 @@ class OutcomeComparisonTests(unittest.TestCase):
                 return ["Answer: 9"]
 
         class Verifier:
+            fit_problem_keys = []
             def predict(self, problem, trace):
                 return {"error_location": "n2", "error_type": "arithmetic_error"}
 
         class Router:
+            fit_problem_keys = []
             def predict(self, texts):
                 return ["CONTINUE"]
 

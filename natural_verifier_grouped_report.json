@@ -1,0 +1,864 @@
+{
+  "generated_utc": "2026-10-11T17:27:49.303820+00:00",
+  "experiment": "natural_mixed_verifier_retraining",
+  "primary_seed": 42,
+  "seeds": [
+    42,
+    7,
+    11,
+    19,
+    23
+  ],
+  "dataset": {
+    "source": "model_generated",
+    "reviewed_count": 39,
+    "unreviewed_count": 1,
+    "excluded_unreviewed_benchmark_ids": [
+      "test/number_theory/1065.json"
+    ],
+    "error_type_counts": {
+      "dependency_error": 3,
+      "missing_assumption": 3,
+      "sign_error": 3,
+      "semantic_interpretation_error": 5,
+      "VALID_NO_REPAIR": 4,
+      "incomplete_solution": 5,
+      "arithmetic_error": 7,
+      "algebraic_transformation_error": 4,
+      "logical_inference_error": 5
+    },
+    "trainable": true,
+    "example_sha256": "5519a052a4d06c3bc06f69edbebec193adb359f509697f40804d07c66f841a23",
+    "note": "Unreviewed rows are an annotation queue. sampling_answer_correct is not a trace-validity label and must not be used as VALID_NO_REPAIR."
+  },
+  "primary_split": {
+    "train": {
+      "count": 21,
+      "example_ids": [
+        "math500-pair-equations/3n",
+        "math500-pair-equations/6u",
+        "math500-sign-equation/nested-8",
+        "math500-stability-qwen2.5-3b/test/intermediate_algebra/1111.json",
+        "math500-test/algebra/1072.json",
+        "math500-test/algebra/1143.json",
+        "math500-test/counting_and_probability/1114.json",
+        "math500-test/counting_and_probability/119.json",
+        "math500-test/geometry/1097.json",
+        "math500-test/geometry/172.json",
+        "math500-test/intermediate_algebra/102.json",
+        "math500-test/intermediate_algebra/1126.json",
+        "math500-test/intermediate_algebra/1166.json",
+        "math500-test/intermediate_algebra/117.json",
+        "math500-test/number_theory/1000.json",
+        "math500-test/number_theory/1002.json",
+        "math500-test/number_theory/109.json",
+        "math500-test/number_theory/1090.json",
+        "math500-test/prealgebra/1044.json",
+        "math500-test/precalculus/1056.json",
+        "math500-test/precalculus/1199.json"
+      ],
+      "problem_keys": [
+        "0347a72d1cc2598f47983f0294e10c902e64cc5a81aecdf27508cf0e2eb16061",
+        "1445107cfa8ca3468f47d54173c762932baa97281a863b2520eaf0d7bf018708",
+        "1b255cc58bcea214713553a4dd918c6ed172f14567ed183d82a8926ed27492e4",
+        "1e211bedc237e6f84de77c2496a913bb0c83b69932993735558c19fc4b8c19d9",
+        "2b4d8f6a9108a69a2162329d328e80c0b1501de59114db18d4bc179858fd9025",
+        "3239c4b65b8c3ab3e607afb5be62d368eee48ce59e65bffc468ec941e0d2b7ec",
+        "4386a73316ec1f406025b9ebd111d891f0905b59e0098670c0b996a5827e5dc4",
+        "4389e079b34ce37d7c5cda8c8d5c45175adfc04c293e491cb0a1265c1d1afd30",
+        "4dd4782b3266fb22df06569b82f9fc244e8a01a739d1f9beb1ecaa59bcb22c8d",
+        "5d173ac798eec61b79a1e08ed1f99aef11b088da524572842699a1a44f6e7499",
+        "8a53bb56dfd2213dc5126831525b4f618732ee3b810d283fce220811f766216f",
+        "9774bf3ebd031cfbd5f7cee845e393a6c2393bd0fe8a88052ba6dda1ece6c881",
+        "a189e6c8590a2ddcd2c15daafc0d00fb52a7586c0809c8488296b612693d8312",
+        "a2cb5bf23bf4eb1c92e2bd655110fd88e27475fdc90005ce988455998375434e",
+        "a54c958016b9b97a4a91fd5871ff40306153d63a0274674992f2bc7fa25aaae4",
+        "b75da017a167efef2e16d818d8167b001de7d401086557bf55ade35e8082fdd6",
+        "dfbf8ac4f92bfa63c8e430eccb8bc954169337d90889d761ee8cf34d46ca9d1b",
+        "f3f6c57bacfe1cc25f1c4e84b5ba21cc0e2633aae80f3e0dd80e02aebaa9bd08",
+        "f7752a03c357839cfde53546c5f204034d092faca7c3f8eb34dd99f3c823343e",
+        "f8f6f795dec2ce4cc2bfcdccee6f2914a93189a5bcfa5caf2fbe936f4802ea8e",
+        "faa2191e75d38ae2818360df4b7759c6b7e20f50c38742209675fb31f63dc607"
+      ],
+      "error_type_counts": {
+        "dependency_error": 1,
+        "missing_assumption": 1,
+        "sign_error": 1,
+        "semantic_interpretation_error": 3,
+        "arithmetic_error": 5,
+        "VALID_NO_REPAIR": 2,
+        "incomplete_solution": 3,
+        "logical_inference_error": 3,
+        "algebraic_transformation_error": 2
+      }
+    },
+    "dev": {
+      "count": 9,
+      "example_ids": [
+        "math500-pair-equations/8d",
+        "math500-stability-stable/test/algebra/101.json",
+        "math500-stress-multisample/13",
+        "math500-test/algebra/101.json",
+        "math500-test/counting_and_probability/10.json",
+        "math500-test/geometry/1140.json",
+        "math500-test/geometry/283.json",
+        "math500-test/intermediate_algebra/1063.json",
+        "math500-test/precalculus/1172.json"
+      ],
+      "problem_keys": [
+        "27b0a02206fa076c7141196a495d0337fa46f007053793efb76e00b2bd76c176",
+        "2e294b88df68ee1b560bdcb35f3e628bc8a387e0b7ec5b19b7c97c0d3fd7f9e7",
+        "48e7ac0f8a0b9c0fdd6cb1180dd03060930dda4d5e119cc8c70699381a63a146",
+        "5d997285c052c4add2d87a364c661c4430cd26a07e55f357ce64ac7e7368ba40",
+        "6c07139e40789182bf68e6653f46f2b033e42b1a1ad4b9b61c370e96f1f572c1",
+        "aea558d1ddd40d9c29938d96109ca543b8804ca00d0ed886bab653122cd7ff41",
+        "b65d96f7ce088a3e65f7f729515687ea1a0ebde39bc25a97219ddc38116052ba",
+        "ca4a1f938560e6f981f11201f79c73a4bef8aad4243f6242caf788221f828a98"
+      ],
+      "error_type_counts": {
+        "dependency_error": 1,
+        "semantic_interpretation_error": 1,
+        "sign_error": 1,
+        "VALID_NO_REPAIR": 1,
+        "algebraic_transformation_error": 1,
+        "missing_assumption": 1,
+        "arithmetic_error": 1,
+        "incomplete_solution": 1,
+        "logical_inference_error": 1
+      }
+    },
+    "test": {
+      "count": 9,
+      "example_ids": [
+        "math500-pair-equations/6a",
+        "math500-stability-stable/test/algebra/1031.json",
+        "math500-stability-stable/test/algebra/1078.json",
+        "math500-test/algebra/1031.json",
+        "math500-test/algebra/1082.json",
+        "math500-test/counting_and_probability/1003.json",
+        "math500-test/counting_and_probability/1009.json",
+        "math500-test/counting_and_probability/1014.json",
+        "math500-test/prealgebra/1003.json"
+      ],
+      "problem_keys": [
+        "50232df3049bbe2a5bffe9f65c37afd706580d3f51eb578b4b6f092aa2990780",
+        "62cf7f862967edc4114edbf24837be105c114a2a5cd1ddf53a43381f5f9f98ad",
+        "86c21740198b847e189f2f42efbab62f5fe7d6bbf4b06d8b9024805fcfe00e9b",
+        "a76c9a18b99806b410b90f550c6f52eef7ce7605ae337e9ad52221fa09037cfa",
+        "a896605b93d45d608a5725473b7ffd0e51e19a3a1bac7144dd1e3189d90bd72d",
+        "b8fde77e07332e6c3ef0f8faef782ae31e69aa4bb5cce66d372efd539ae474a1",
+        "e70587774495117d96e2c2382d60f8b413351d22a7a608d7403b664e24936046",
+        "f17f53190ede9386b8d79804510b5db631a2221832595291c586fea441c7acfe"
+      ],
+      "error_type_counts": {
+        "dependency_error": 1,
+        "semantic_interpretation_error": 1,
+        "sign_error": 1,
+        "incomplete_solution": 1,
+        "algebraic_transformation_error": 1,
+        "missing_assumption": 1,
+        "VALID_NO_REPAIR": 1,
+        "logical_inference_error": 1,
+        "arithmetic_error": 1
+      }
+    }
+  },
+  "metric_definitions": {
+    "repair_trigger_precision": "Among traces where a repair is predicted, the fraction reviewed as invalid.",
+    "repair_trigger_recall": "Among traces reviewed as invalid, the fraction where a repair is predicted.",
+    "false_positive_repair_rate": "Among traces reviewed as valid, the fraction where a repair is predicted.",
+    "error_location_accuracy": "Among invalid traces, the fraction whose predicted node is the reviewed first error.",
+    "error_location_f1": "Exact-node F1. A true positive is an invalid trace with the reviewed node. Any other repair prediction is a false positive. An invalid trace without that node is a false negative.",
+    "error_type_macro_f1": "Unweighted mean F1 over VALID_NO_REPAIR and the eight error codes. Abstention is scored as VALID_NO_REPAIR."
+  },
+  "systems": {
+    "tfidf_logistic_regression": {
+      "role": "retrained_tfidf_baseline",
+      "representation": "word and character TF-IDF with logistic regression",
+      "trained_on": "reviewed_natural_traces",
+      "primary_seed_details": {
+        "development_metrics": {
+          "example_count": 9,
+          "valid_count": 1,
+          "invalid_count": 8,
+          "repair_trigger_true_positives": 8,
+          "repair_trigger_false_positives": 1,
+          "repair_trigger_false_negatives": 0,
+          "repair_trigger_true_negatives": 0,
+          "repair_trigger_precision": 0.888889,
+          "repair_trigger_recall": 1.0,
+          "false_positive_repair_rate": 1.0,
+          "error_location_accuracy": 0.5,
+          "error_location_f1": 0.470588,
+          "error_type_macro_f1": 0.0
+        },
+        "test_predictions": [
+          {
+            "example_id": "math500-pair-equations/6a",
+            "expected_location": "n4",
+            "predicted_location": "n8",
+            "expected_type": "dependency_error",
+            "predicted_type": "arithmetic_error",
+            "location_confidence": 0.550698
+          },
+          {
+            "example_id": "math500-stability-stable/test/algebra/1031.json",
+            "expected_location": "n4",
+            "predicted_location": "n2",
+            "expected_type": "semantic_interpretation_error",
+            "predicted_type": "arithmetic_error",
+            "location_confidence": 0.498212
+          },
+          {
+            "example_id": "math500-stability-stable/test/algebra/1078.json",
+            "expected_location": "n5",
+            "predicted_location": "n5",
+            "expected_type": "sign_error",
+            "predicted_type": "arithmetic_error",
+            "location_confidence": 0.543058
+          },
+          {
+            "example_id": "math500-test/algebra/1031.json",
+            "expected_location": "n2",
+            "predicted_location": "n8",
+            "expected_type": "incomplete_solution",
+            "predicted_type": "arithmetic_error",
+            "location_confidence": 0.503497
+          },
+          {
+            "example_id": "math500-test/algebra/1082.json",
+            "expected_location": "n3",
+            "predicted_location": "n2",
+            "expected_type": "algebraic_transformation_error",
+            "predicted_type": "arithmetic_error",
+            "location_confidence": 0.535757
+          },
+          {
+            "example_id": "math500-test/counting_and_probability/1003.json",
+            "expected_location": "n2",
+            "predicted_location": "n7",
+            "expected_type": "missing_assumption",
+            "predicted_type": "arithmetic_error",
+            "location_confidence": 0.429129
+          },
+          {
+            "example_id": "math500-test/counting_and_probability/1009.json",
+            "expected_location": null,
+            "predicted_location": "n4",
+            "expected_type": "VALID_NO_REPAIR",
+            "predicted_type": "arithmetic_error",
+            "location_confidence": 0.518076
+          },
+          {
+            "example_id": "math500-test/counting_and_probability/1014.json",
+            "expected_location": "n5",
+            "predicted_location": "n2",
+            "expected_type": "logical_inference_error",
+            "predicted_type": "arithmetic_error",
+            "location_confidence": 0.533024
+          },
+          {
+            "example_id": "math500-test/prealgebra/1003.json",
+            "expected_location": "n6",
+            "predicted_location": "n2",
+            "expected_type": "arithmetic_error",
+            "predicted_type": "arithmetic_error",
+            "location_confidence": 0.468851
+          }
+        ]
+      },
+      "splits": [
+        {
+          "seed": 42,
+          "location_threshold": 0.35,
+          "test_metrics": {
+            "example_count": 9,
+            "valid_count": 1,
+            "invalid_count": 8,
+            "repair_trigger_true_positives": 8,
+            "repair_trigger_false_positives": 1,
+            "repair_trigger_false_negatives": 0,
+            "repair_trigger_true_negatives": 0,
+            "repair_trigger_precision": 0.888889,
+            "repair_trigger_recall": 1.0,
+            "false_positive_repair_rate": 1.0,
+            "error_location_accuracy": 0.125,
+            "error_location_f1": 0.117647,
+            "error_type_macro_f1": 0.022222
+          }
+        },
+        {
+          "seed": 7,
+          "location_threshold": 0.95,
+          "test_metrics": {
+            "example_count": 9,
+            "valid_count": 1,
+            "invalid_count": 8,
+            "repair_trigger_true_positives": 0,
+            "repair_trigger_false_positives": 0,
+            "repair_trigger_false_negatives": 8,
+            "repair_trigger_true_negatives": 1,
+            "repair_trigger_precision": null,
+            "repair_trigger_recall": 0.0,
+            "false_positive_repair_rate": 0.0,
+            "error_location_accuracy": 0.0,
+            "error_location_f1": 0.0,
+            "error_type_macro_f1": 0.022222
+          }
+        },
+        {
+          "seed": 11,
+          "location_threshold": 0.5,
+          "test_metrics": {
+            "example_count": 9,
+            "valid_count": 1,
+            "invalid_count": 8,
+            "repair_trigger_true_positives": 5,
+            "repair_trigger_false_positives": 1,
+            "repair_trigger_false_negatives": 3,
+            "repair_trigger_true_negatives": 0,
+            "repair_trigger_precision": 0.833333,
+            "repair_trigger_recall": 0.625,
+            "false_positive_repair_rate": 1.0,
+            "error_location_accuracy": 0.25,
+            "error_location_f1": 0.285714,
+            "error_type_macro_f1": 0.031746
+          }
+        },
+        {
+          "seed": 19,
+          "location_threshold": 0.4,
+          "test_metrics": {
+            "example_count": 9,
+            "valid_count": 1,
+            "invalid_count": 8,
+            "repair_trigger_true_positives": 8,
+            "repair_trigger_false_positives": 1,
+            "repair_trigger_false_negatives": 0,
+            "repair_trigger_true_negatives": 0,
+            "repair_trigger_precision": 0.888889,
+            "repair_trigger_recall": 1.0,
+            "false_positive_repair_rate": 1.0,
+            "error_location_accuracy": 0.625,
+            "error_location_f1": 0.588235,
+            "error_type_macro_f1": 0.022222
+          }
+        },
+        {
+          "seed": 23,
+          "location_threshold": 0.45,
+          "test_metrics": {
+            "example_count": 9,
+            "valid_count": 1,
+            "invalid_count": 8,
+            "repair_trigger_true_positives": 6,
+            "repair_trigger_false_positives": 0,
+            "repair_trigger_false_negatives": 2,
+            "repair_trigger_true_negatives": 1,
+            "repair_trigger_precision": 1.0,
+            "repair_trigger_recall": 0.75,
+            "false_positive_repair_rate": 0.0,
+            "error_location_accuracy": 0.0,
+            "error_location_f1": 0.0,
+            "error_type_macro_f1": 0.087302
+          }
+        }
+      ],
+      "repeated_split_summary": {
+        "repair_trigger_precision": {
+          "mean": 0.902778,
+          "minimum": 0.833333,
+          "maximum": 1.0,
+          "splits": 4
+        },
+        "repair_trigger_recall": {
+          "mean": 0.675,
+          "minimum": 0.0,
+          "maximum": 1.0,
+          "splits": 5
+        },
+        "false_positive_repair_rate": {
+          "mean": 0.6,
+          "minimum": 0.0,
+          "maximum": 1.0,
+          "splits": 5
+        },
+        "error_location_accuracy": {
+          "mean": 0.2,
+          "minimum": 0.0,
+          "maximum": 0.625,
+          "splits": 5
+        },
+        "error_location_f1": {
+          "mean": 0.198319,
+          "minimum": 0.0,
+          "maximum": 0.588235,
+          "splits": 5
+        },
+        "error_type_macro_f1": {
+          "mean": 0.037143,
+          "minimum": 0.022222,
+          "maximum": 0.087302,
+          "splits": 5
+        }
+      }
+    },
+    "tfidf_svd_logistic_regression": {
+      "role": "stronger_learned_representation",
+      "representation": "the same TF-IDF features projected by truncated SVD, then logistic regression",
+      "trained_on": "reviewed_natural_traces",
+      "primary_seed_details": {
+        "development_metrics": {
+          "example_count": 9,
+          "valid_count": 1,
+          "invalid_count": 8,
+          "repair_trigger_true_positives": 0,
+          "repair_trigger_false_positives": 0,
+          "repair_trigger_false_negatives": 8,
+          "repair_trigger_true_negatives": 1,
+          "repair_trigger_precision": null,
+          "repair_trigger_recall": 0.0,
+          "false_positive_repair_rate": 0.0,
+          "error_location_accuracy": 0.0,
+          "error_location_f1": 0.0,
+          "error_type_macro_f1": 0.022222
+        },
+        "test_predictions": [
+          {
+            "example_id": "math500-pair-equations/6a",
+            "expected_location": "n4",
+            "predicted_location": null,
+            "expected_type": "dependency_error",
+            "predicted_type": "VALID_NO_REPAIR",
+            "location_confidence": 0.638195
+          },
+          {
+            "example_id": "math500-stability-stable/test/algebra/1031.json",
+            "expected_location": "n4",
+            "predicted_location": null,
+            "expected_type": "semantic_interpretation_error",
+            "predicted_type": "VALID_NO_REPAIR",
+            "location_confidence": 0.521427
+          },
+          {
+            "example_id": "math500-stability-stable/test/algebra/1078.json",
+            "expected_location": "n5",
+            "predicted_location": null,
+            "expected_type": "sign_error",
+            "predicted_type": "VALID_NO_REPAIR",
+            "location_confidence": 0.523101
+          },
+          {
+            "example_id": "math500-test/algebra/1031.json",
+            "expected_location": "n2",
+            "predicted_location": null,
+            "expected_type": "incomplete_solution",
+            "predicted_type": "VALID_NO_REPAIR",
+            "location_confidence": 0.517615
+          },
+          {
+            "example_id": "math500-test/algebra/1082.json",
+            "expected_location": "n3",
+            "predicted_location": null,
+            "expected_type": "algebraic_transformation_error",
+            "predicted_type": "VALID_NO_REPAIR",
+            "location_confidence": 0.541524
+          },
+          {
+            "example_id": "math500-test/counting_and_probability/1003.json",
+            "expected_location": "n2",
+            "predicted_location": null,
+            "expected_type": "missing_assumption",
+            "predicted_type": "VALID_NO_REPAIR",
+            "location_confidence": 0.472478
+          },
+          {
+            "example_id": "math500-test/counting_and_probability/1009.json",
+            "expected_location": null,
+            "predicted_location": null,
+            "expected_type": "VALID_NO_REPAIR",
+            "predicted_type": "VALID_NO_REPAIR",
+            "location_confidence": 0.530634
+          },
+          {
+            "example_id": "math500-test/counting_and_probability/1014.json",
+            "expected_location": "n5",
+            "predicted_location": null,
+            "expected_type": "logical_inference_error",
+            "predicted_type": "VALID_NO_REPAIR",
+            "location_confidence": 0.542462
+          },
+          {
+            "example_id": "math500-test/prealgebra/1003.json",
+            "expected_location": "n6",
+            "predicted_location": null,
+            "expected_type": "arithmetic_error",
+            "predicted_type": "VALID_NO_REPAIR",
+            "location_confidence": 0.514022
+          }
+        ]
+      },
+      "splits": [
+        {
+          "seed": 42,
+          "location_threshold": 0.95,
+          "test_metrics": {
+            "example_count": 9,
+            "valid_count": 1,
+            "invalid_count": 8,
+            "repair_trigger_true_positives": 0,
+            "repair_trigger_false_positives": 0,
+            "repair_trigger_false_negatives": 8,
+            "repair_trigger_true_negatives": 1,
+            "repair_trigger_precision": null,
+            "repair_trigger_recall": 0.0,
+            "false_positive_repair_rate": 0.0,
+            "error_location_accuracy": 0.0,
+            "error_location_f1": 0.0,
+            "error_type_macro_f1": 0.022222
+          }
+        },
+        {
+          "seed": 7,
+          "location_threshold": 0.95,
+          "test_metrics": {
+            "example_count": 9,
+            "valid_count": 1,
+            "invalid_count": 8,
+            "repair_trigger_true_positives": 0,
+            "repair_trigger_false_positives": 0,
+            "repair_trigger_false_negatives": 8,
+            "repair_trigger_true_negatives": 1,
+            "repair_trigger_precision": null,
+            "repair_trigger_recall": 0.0,
+            "false_positive_repair_rate": 0.0,
+            "error_location_accuracy": 0.0,
+            "error_location_f1": 0.0,
+            "error_type_macro_f1": 0.022222
+          }
+        },
+        {
+          "seed": 11,
+          "location_threshold": 0.5,
+          "test_metrics": {
+            "example_count": 9,
+            "valid_count": 1,
+            "invalid_count": 8,
+            "repair_trigger_true_positives": 7,
+            "repair_trigger_false_positives": 1,
+            "repair_trigger_false_negatives": 1,
+            "repair_trigger_true_negatives": 0,
+            "repair_trigger_precision": 0.875,
+            "repair_trigger_recall": 0.875,
+            "false_positive_repair_rate": 1.0,
+            "error_location_accuracy": 0.0,
+            "error_location_f1": 0.0,
+            "error_type_macro_f1": 0.024691
+          }
+        },
+        {
+          "seed": 19,
+          "location_threshold": 0.95,
+          "test_metrics": {
+            "example_count": 9,
+            "valid_count": 1,
+            "invalid_count": 8,
+            "repair_trigger_true_positives": 0,
+            "repair_trigger_false_positives": 0,
+            "repair_trigger_false_negatives": 8,
+            "repair_trigger_true_negatives": 1,
+            "repair_trigger_precision": null,
+            "repair_trigger_recall": 0.0,
+            "false_positive_repair_rate": 0.0,
+            "error_location_accuracy": 0.0,
+            "error_location_f1": 0.0,
+            "error_type_macro_f1": 0.022222
+          }
+        },
+        {
+          "seed": 23,
+          "location_threshold": 0.95,
+          "test_metrics": {
+            "example_count": 9,
+            "valid_count": 1,
+            "invalid_count": 8,
+            "repair_trigger_true_positives": 0,
+            "repair_trigger_false_positives": 0,
+            "repair_trigger_false_negatives": 8,
+            "repair_trigger_true_negatives": 1,
+            "repair_trigger_precision": null,
+            "repair_trigger_recall": 0.0,
+            "false_positive_repair_rate": 0.0,
+            "error_location_accuracy": 0.0,
+            "error_location_f1": 0.0,
+            "error_type_macro_f1": 0.022222
+          }
+        }
+      ],
+      "repeated_split_summary": {
+        "repair_trigger_precision": {
+          "mean": 0.875,
+          "minimum": 0.875,
+          "maximum": 0.875,
+          "splits": 1
+        },
+        "repair_trigger_recall": {
+          "mean": 0.175,
+          "minimum": 0.0,
+          "maximum": 0.875,
+          "splits": 5
+        },
+        "false_positive_repair_rate": {
+          "mean": 0.2,
+          "minimum": 0.0,
+          "maximum": 1.0,
+          "splits": 5
+        },
+        "error_location_accuracy": {
+          "mean": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "splits": 5
+        },
+        "error_location_f1": {
+          "mean": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "splits": 5
+        },
+        "error_type_macro_f1": {
+          "mean": 0.022716,
+          "minimum": 0.022222,
+          "maximum": 0.024691,
+          "splits": 5
+        }
+      }
+    },
+    "synthetic_tfidf_baseline": {
+      "role": "current_tfidf_baseline_not_retrained",
+      "representation": "word and character TF-IDF with logistic regression",
+      "trained_on": "typed_verifier_pilot.json",
+      "location_threshold_selected_on": "synthetic_development_split",
+      "primary_seed_details": {
+        "test_predictions": [
+          {
+            "example_id": "math500-pair-equations/6a",
+            "expected_location": "n4",
+            "predicted_location": null,
+            "expected_type": "dependency_error",
+            "predicted_type": "VALID_NO_REPAIR",
+            "location_confidence": 0.535249
+          },
+          {
+            "example_id": "math500-stability-stable/test/algebra/1031.json",
+            "expected_location": "n4",
+            "predicted_location": "n5",
+            "expected_type": "semantic_interpretation_error",
+            "predicted_type": "missing_assumption",
+            "location_confidence": 0.7099
+          },
+          {
+            "example_id": "math500-stability-stable/test/algebra/1078.json",
+            "expected_location": "n5",
+            "predicted_location": "n5",
+            "expected_type": "sign_error",
+            "predicted_type": "missing_assumption",
+            "location_confidence": 0.628548
+          },
+          {
+            "example_id": "math500-test/algebra/1031.json",
+            "expected_location": "n2",
+            "predicted_location": "n5",
+            "expected_type": "incomplete_solution",
+            "predicted_type": "arithmetic_error",
+            "location_confidence": 0.72691
+          },
+          {
+            "example_id": "math500-test/algebra/1082.json",
+            "expected_location": "n3",
+            "predicted_location": "n5",
+            "expected_type": "algebraic_transformation_error",
+            "predicted_type": "dependency_error",
+            "location_confidence": 0.655869
+          },
+          {
+            "example_id": "math500-test/counting_and_probability/1003.json",
+            "expected_location": "n2",
+            "predicted_location": "n5",
+            "expected_type": "missing_assumption",
+            "predicted_type": "logical_inference_error",
+            "location_confidence": 0.572605
+          },
+          {
+            "example_id": "math500-test/counting_and_probability/1009.json",
+            "expected_location": null,
+            "predicted_location": "n5",
+            "expected_type": "VALID_NO_REPAIR",
+            "predicted_type": "semantic_interpretation_error",
+            "location_confidence": 0.734949
+          },
+          {
+            "example_id": "math500-test/counting_and_probability/1014.json",
+            "expected_location": "n5",
+            "predicted_location": "n5",
+            "expected_type": "logical_inference_error",
+            "predicted_type": "dependency_error",
+            "location_confidence": 0.662464
+          },
+          {
+            "example_id": "math500-test/prealgebra/1003.json",
+            "expected_location": "n6",
+            "predicted_location": "n5",
+            "expected_type": "arithmetic_error",
+            "predicted_type": "dependency_error",
+            "location_confidence": 0.639668
+          }
+        ]
+      },
+      "splits": [
+        {
+          "seed": 42,
+          "location_threshold": 0.55,
+          "test_metrics": {
+            "example_count": 9,
+            "valid_count": 1,
+            "invalid_count": 8,
+            "repair_trigger_true_positives": 7,
+            "repair_trigger_false_positives": 1,
+            "repair_trigger_false_negatives": 1,
+            "repair_trigger_true_negatives": 0,
+            "repair_trigger_precision": 0.875,
+            "repair_trigger_recall": 0.875,
+            "false_positive_repair_rate": 1.0,
+            "error_location_accuracy": 0.25,
+            "error_location_f1": 0.25,
+            "error_type_macro_f1": 0.0
+          }
+        },
+        {
+          "seed": 7,
+          "location_threshold": 0.55,
+          "test_metrics": {
+            "example_count": 9,
+            "valid_count": 1,
+            "invalid_count": 8,
+            "repair_trigger_true_positives": 6,
+            "repair_trigger_false_positives": 1,
+            "repair_trigger_false_negatives": 2,
+            "repair_trigger_true_negatives": 0,
+            "repair_trigger_precision": 0.857143,
+            "repair_trigger_recall": 0.75,
+            "false_positive_repair_rate": 1.0,
+            "error_location_accuracy": 0.0,
+            "error_location_f1": 0.0,
+            "error_type_macro_f1": 0.111111
+          }
+        },
+        {
+          "seed": 11,
+          "location_threshold": 0.55,
+          "test_metrics": {
+            "example_count": 9,
+            "valid_count": 1,
+            "invalid_count": 8,
+            "repair_trigger_true_positives": 6,
+            "repair_trigger_false_positives": 1,
+            "repair_trigger_false_negatives": 2,
+            "repair_trigger_true_negatives": 0,
+            "repair_trigger_precision": 0.857143,
+            "repair_trigger_recall": 0.75,
+            "false_positive_repair_rate": 1.0,
+            "error_location_accuracy": 0.125,
+            "error_location_f1": 0.133333,
+            "error_type_macro_f1": 0.111111
+          }
+        },
+        {
+          "seed": 19,
+          "location_threshold": 0.55,
+          "test_metrics": {
+            "example_count": 9,
+            "valid_count": 1,
+            "invalid_count": 8,
+            "repair_trigger_true_positives": 5,
+            "repair_trigger_false_positives": 1,
+            "repair_trigger_false_negatives": 3,
+            "repair_trigger_true_negatives": 0,
+            "repair_trigger_precision": 0.833333,
+            "repair_trigger_recall": 0.625,
+            "false_positive_repair_rate": 1.0,
+            "error_location_accuracy": 0.25,
+            "error_location_f1": 0.285714,
+            "error_type_macro_f1": 0.111111
+          }
+        },
+        {
+          "seed": 23,
+          "location_threshold": 0.55,
+          "test_metrics": {
+            "example_count": 9,
+            "valid_count": 1,
+            "invalid_count": 8,
+            "repair_trigger_true_positives": 7,
+            "repair_trigger_false_positives": 1,
+            "repair_trigger_false_negatives": 1,
+            "repair_trigger_true_negatives": 0,
+            "repair_trigger_precision": 0.875,
+            "repair_trigger_recall": 0.875,
+            "false_positive_repair_rate": 1.0,
+            "error_location_accuracy": 0.0,
+            "error_location_f1": 0.0,
+            "error_type_macro_f1": 0.055556
+          }
+        }
+      ],
+      "repeated_split_summary": {
+        "repair_trigger_precision": {
+          "mean": 0.859524,
+          "minimum": 0.833333,
+          "maximum": 0.875,
+          "splits": 5
+        },
+        "repair_trigger_recall": {
+          "mean": 0.775,
+          "minimum": 0.625,
+          "maximum": 0.875,
+          "splits": 5
+        },
+        "false_positive_repair_rate": {
+          "mean": 1.0,
+          "minimum": 1.0,
+          "maximum": 1.0,
+          "splits": 5
+        },
+        "error_location_accuracy": {
+          "mean": 0.125,
+          "minimum": 0.0,
+          "maximum": 0.25,
+          "splits": 5
+        },
+        "error_location_f1": {
+          "mean": 0.13381,
+          "minimum": 0.0,
+          "maximum": 0.285714,
+          "splits": 5
+        },
+        "error_type_macro_f1": {
+          "mean": 0.077778,
+          "minimum": 0.0,
+          "maximum": 0.111111,
+          "splits": 5
+        }
+      }
+    }
+  },
+  "limitations": [
+    "Training uses 39 reviewed model-generated traces. One unreadable trace is excluded.",
+    "All generations of a whitespace-normalized problem stay in one partition. Each partition covers every observed class.",
+    "Means are across five problem-grouped splits of the same small dataset; these are not independent benchmark trials.",
+    "The synthetic TF-IDF model is not retrained here. Its earlier perfect score was on eight synthetic examples.",
+    "The stronger representation is truncated SVD over the same TF-IDF features, not a pretrained language-model encoder.",
+    "Reference answers, sampling correctness, annotation notes, and recovery actions are not features.",
+    "These metrics do not measure whether a later repair improves the final answer."
+  ]
+}
