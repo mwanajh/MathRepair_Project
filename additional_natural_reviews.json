@@ -1,0 +1,72 @@
+[
+  {
+    "benchmark_id": "test/number_theory/1055.json",
+    "trace_validity": "invalid",
+    "error_location": "n7",
+    "error_type": "semantic_interpretation_error",
+    "recovery_action": "REPLAN",
+    "annotation_note": "Step 6 asserts that the original total exceeds 200, whereas the statement places this observation after redistribution. It must constrain X + 53 > 200, together with X divisible by 7 and X + 53 divisible by 8. No minimum or final answer is computed. This first-error interpretation needs a second reviewer because the wording is potentially ambiguous.",
+    "reviewer": "Codex mathematical review",
+    "review_status": "provisional"
+  },
+  {
+    "benchmark_id": "test/geometry/229.json",
+    "trace_validity": "invalid",
+    "error_location": "n4",
+    "error_type": "logical_inference_error",
+    "recovery_action": "REPLAN",
+    "annotation_note": "Step 3 assumes the base remains fixed without justification. With coordinates u=y-ax and v=y-bx, the two areas are (c-d)^2/abs(a-b) and (c+d)^2/abs(a-b); changing d to -d changes both coordinate widths. Step 4 also equates a length difference with area. Finally a=b makes the region degenerate, so a=b=c=1 is inadmissible.",
+    "reviewer": "Codex mathematical review",
+    "review_status": "provisional"
+  },
+  {
+    "benchmark_id": "test/prealgebra/1128.json",
+    "trace_validity": "invalid",
+    "error_location": "n3",
+    "error_type": "semantic_interpretation_error",
+    "recovery_action": "REPLAN",
+    "annotation_note": "Step 1's sum of inventory options does not itself assert a personality count. The first definite counting error is step 2: optional hair gives four choices (three hairstyles or bald), not two. With two shoe options, the product is 4*2*1*2*2*2 = 64. The trace also omits shoes and never computes the product.",
+    "reviewer": "Codex mathematical review",
+    "review_status": "provisional"
+  },
+  {
+    "benchmark_id": "test/prealgebra/1139.json",
+    "trace_validity": "invalid",
+    "error_location": "n7",
+    "error_type": "incomplete_solution",
+    "recovery_action": "REPLAN",
+    "annotation_note": "Steps 1-5 are valid observations. The terminal step lists expressions rather than distinct numerical results and does not answer how many values are possible. Exhaustive order-preserving parenthesization yields 121, 122, 126 and 144, hence four distinct values. This is a terminal incompleteness label rather than evidence that the preceding transformations are false.",
+    "reviewer": "Codex mathematical review",
+    "review_status": "provisional"
+  },
+  {
+    "benchmark_id": "test/prealgebra/1203.json",
+    "trace_validity": "valid",
+    "error_location": null,
+    "error_type": "VALID_NO_REPAIR",
+    "recovery_action": "CONTINUE",
+    "annotation_note": "60% off means the price paid is 40% of the original. The trace correctly solves 0.4x=14.40, computes x=36, and states the requested original price. Rendering/escape artifacts do not change this mathematical argument.",
+    "reviewer": "Codex mathematical review",
+    "review_status": "provisional"
+  },
+  {
+    "benchmark_id": "test/precalculus/1133.json",
+    "trace_validity": "invalid",
+    "error_location": "n3",
+    "error_type": "logical_inference_error",
+    "recovery_action": "BACKTRACK",
+    "annotation_note": "Step 2 contradicts midpoint: GF=FH, so GF:FH is 1:1, not 2:1. The centroid's 2:1 rule applies to a vertex-to-opposite-midpoint median, not generally AH or BH. These later claims cannot support the requested squared-distance sum.",
+    "reviewer": "Codex mathematical review",
+    "review_status": "provisional"
+  },
+  {
+    "benchmark_id": "test/precalculus/1146.json",
+    "trace_validity": "invalid",
+    "error_location": "n5",
+    "error_type": "algebraic_transformation_error",
+    "recovery_action": "LOCAL_REPAIR",
+    "annotation_note": "The sin(7x) expansion in step 2 is correct. In step 4 the coefficient in a*sin(7x) is -64a, not -64; the scalar a was dropped. Matching sin(x)^7 gives a=-1/64, and subsequent matching gives b=7/64, c=-21/64, d=35/64. Step 5 also incorrectly changes the left-hand coefficient, which is fixed at 1.",
+    "reviewer": "Codex mathematical review",
+    "review_status": "provisional"
+  }
+]

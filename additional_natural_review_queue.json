@@ -1,0 +1,157 @@
+[
+  {
+    "benchmark_id": "test/number_theory/1055.json",
+    "problem": "You have seven bags of gold coins. Each bag has the same number of gold coins. One day, you find a bag of 53 coins. You decide to redistribute the number of coins you have so that all eight bags you hold have the same number of coins. You successfully manage to redistribute all the coins, and you also note that you have more than 200 coins. What is the smallest number of coins you could have had before finding the bag of 53 coins?",
+    "steps": [
+      "Add the 53 coins to the total number of coins in the other seven bags.",
+      "Let the total number of coins in the other seven bags be represented as X. Therefore, the total number of coins becomes X + 53.",
+      "Since you now have eight bags with an equal number of coins, the total number of coins is divisible by 8.",
+      "Let the number of coins in each of the eight bags be Y. Therefore, the total number of coins is 8Y.",
+      "The total number of coins before finding the bag of 53 coins is 8Y - 53.",
+      "You have more than 200 coins before finding the bag of 53 coins, so 8Y - 53 > 200."
+    ],
+    "source": "frozen40_closed_baseline_traces.jsonl",
+    "label_status": "reviewed_provisional",
+    "trace_validity": "invalid",
+    "error_location": "n7",
+    "error_type": "semantic_interpretation_error",
+    "recovery_action": "REPLAN",
+    "annotation_note": "The wording says the total after finding the 53-coin bag and redistribution is more than 200. Step 6 instead applies the inequality to the pre-discovery total (8Y-53), changing the stated condition. The trace also does not compute the smallest admissible value. Retain second-review flag because the pronoun/reference can be read ambiguously.",
+    "reviewer": "Codex mathematical review"
+  },
+  {
+    "benchmark_id": "test/geometry/183.json",
+    "problem": "A hexagon is inscribed in a circle: [asy]\npair pA, pB, pC, pD, pE, pF, pO;\npO = (0, 0);\npA = pO + dir(-10);\npB = pO + dir(60);\npC = pO + dir(130);\npD = pO + dir(170);\npE = pO + dir(-160);\npF = pO + dir(-80);\ndraw(pA--pB--pC--pD--pE--pF--pA);\nlabel(\"$105^\\circ$\", pF, N * 2);\nlabel(\"$110^\\circ$\", pB, SW * 1.5);\nlabel(\"$\\alpha$\", pD, E);\ndraw(circle(pO, 1));\n[/asy] What is the measure of $\\alpha$, in degrees?",
+    "steps": [
+      "Extend one side of the hexagon to find the central angles corresponding to the inscribed angles given.",
+      "Calculate the central angles corresponding to the given inscribed angles by doubling the inscribed angle as the inscribed angle is half of the central angle.",
+      "Sum the central angles to find the total central angle around the circle, which is 360 degrees.",
+      "Subtract the sum of the known central angles from 360 degrees to find the measure of the remaining central angle, which corresponds to the inscribed angle $\beta$."
+    ],
+    "source": "frozen40_closed_baseline_traces.jsonl",
+    "label_status": "reviewed_provisional",
+    "trace_validity": "invalid",
+    "error_location": "n5",
+    "error_type": "incomplete_solution",
+    "recovery_action": "REPLAN",
+    "annotation_note": "Diagram review confirms the displayed 105-degree mark is the exterior/supplementary angle at F, while the east-facing alpha angle at D is the exterior angle 145 degrees. The trace never computes this numerical answer; its terminal step is therefore incomplete.",
+    "reviewer": "Codex mathematical review"
+  },
+  {
+    "benchmark_id": "test/geometry/229.json",
+    "problem": "The parallelogram bounded by the lines $y=ax+c$, $y=ax+d$, $y=bx+c$, and $y=bx+d$ has area 18. The parallelogram bounded by the lines $y=ax+c$, $y=ax-d$, $y=bx+c$, and $y=bx-d$ has area 72. Given that $a$, $b$, $c$, and $d$ are positive integers, what is the smallest possible value of $a+b+c+d$?",
+    "steps": [
+      "Subtract the areas of the two parallelograms to find the effect of changing $d$ and $-d$ on the area.",
+      "The difference in areas is $72 - 18 = 54$, which corresponds to the change in $d$ and $-d$ in the second parallelogram.",
+      "Since the area of a parallelogram is base times height, and the base is the same in both cases, the change in area is solely due to the change in height.",
+      "The change in height is $d - (-d) = 2d$, so $2d = 54$ and $d = 27$.",
+      "Given that $a$, $b$, and $c$ are positive integers and do not change the area calculation for the second parallelogram, we can assume they are the same as in the first parallelogram.",
+      "To find the smallest possible value of $a+b+c+d$, we assume $a=b=c=1$ since they are positive integers and the problem does not specify otherwise."
+    ],
+    "source": "frozen40_closed_baseline_traces.jsonl",
+    "label_status": "unreviewed",
+    "trace_validity": null,
+    "error_location": null,
+    "error_type": null,
+    "recovery_action": null,
+    "annotation_note": "",
+    "reviewer": null
+  },
+  {
+    "benchmark_id": "test/prealgebra/1128.json",
+    "problem": "Tom got a Mr. Potato Head for his birthday. It came with 3 hairstyles, 2 sets of eyebrows, 1 pair of googly eyes, 2 sets of ears, and 2 sets of lips, a pair of regular shoes, and a bonus pair of clown shoes. If a complete Mr. Potato Head personality includes eyebrows, eyes, ears, lips, shoes and optionally hair, how many different wacky personalities can Tom come up with? Note that Mr. Potato Head can be bald.\n\nNote: You cannot \"mix and match\".  For example, you cannot take the left eyebrow from one pair and the right eyebrow from the other pair.",
+    "steps": [
+      "Tom has 3 hairstyles, 2 sets of eyebrows, 1 pair of googly eyes, 2 sets of ears, and 2 sets of lips, making a total of 3 + 2 + 1 + 2 + 2 = 10 different facial features.",
+      "Since Mr. Potato Head can be bald, there are 2 choices for the hair feature (with or without hair).",
+      "For the eyebrows, there are 2 sets to choose from, so there are 2 choices.",
+      "For the eyes, there is 1 pair of googly eyes, so there is 1 choice.",
+      "For the ears, there are 2 sets to choose from, so there are 2 choices.",
+      "For the lips, there are 2 sets to choose from, so there are 2 choices."
+    ],
+    "source": "frozen40_closed_baseline_traces.jsonl",
+    "label_status": "unreviewed",
+    "trace_validity": null,
+    "error_location": null,
+    "error_type": null,
+    "recovery_action": null,
+    "annotation_note": "",
+    "reviewer": null
+  },
+  {
+    "benchmark_id": "test/prealgebra/1139.json",
+    "problem": "The expression $2\\cdot 3 \\cdot 4\\cdot 5+1$ is equal to 121, since multiplication is carried out before addition. However, we can obtain values other than 121 for this expression if we are allowed to change it by inserting parentheses. For example, we can obtain 144 by writing \\[\n(2\\cdot (3\\cdot 4)) \\cdot (5+1) = 144.\n\\]In total, how many values can be obtained from the expression $2\\cdot 3\\cdot 4 \\cdot 5 + 1$ by inserting parentheses? (Note that rearranging terms is not allowed, only inserting parentheses).",
+    "steps": [
+      "Rewriting the expression as $2 \times 3 \times 4 \times 5 + 1$ for simplicity.",
+      "Considering the expression can be broken down into parts: $2 \times 3 \times 4 \times 5$ and $+1$.",
+      "The value of $2 \times 3 \times 4 \times 5$ is 120, so the expression becomes 120 + 1 = 121 without any parentheses.",
+      "Inserting parentheses can change the order of operations, potentially altering the result.",
+      "By inserting parentheses, we can change the order of multiplication and addition.",
+      "Possible values include: $2 \times (3 \times 4) \times 5 + 1$, $(2 \times 3) \times (4 \times 5) + 1$, and other combinations that change the order of operations."
+    ],
+    "source": "frozen40_closed_baseline_traces.jsonl",
+    "label_status": "unreviewed",
+    "trace_validity": null,
+    "error_location": null,
+    "error_type": null,
+    "recovery_action": null,
+    "annotation_note": "",
+    "reviewer": null
+  },
+  {
+    "benchmark_id": "test/prealgebra/1203.json",
+    "problem": "A shirt's sale price is marked $\\$14.40$, which is $60\\%$ off the original price. How many dollars was the original price of the shirt?",
+    "steps": [
+      "Let the original price be $x$. The sale price is $60\textbackslash\textpercent$ off, meaning the sale price is $40\textbackslash\textpercent$ of the original price, or $0.4x$. We know $0.4x = 14.40$. Solving for $x$, we get $x = \frac{14.40}{0.4}$.",
+      "Calculate $x = \frac{14.40}{0.4} = 36$.",
+      "Therefore, the original price of the shirt was $36$."
+    ],
+    "source": "frozen40_closed_baseline_traces.jsonl",
+    "label_status": "unreviewed",
+    "trace_validity": null,
+    "error_location": null,
+    "error_type": null,
+    "recovery_action": null,
+    "annotation_note": "",
+    "reviewer": null
+  },
+  {
+    "benchmark_id": "test/precalculus/1133.json",
+    "problem": "Let $G$ and $H$ denote the centroid and orthocenter of triangle $ABC,$ respectively.   Let $F$ be the midpoint of $\\overline{GH}.$  Express $AF^2 + BF^2 + CF^2$ in terms of the side lengths $a,$ $b,$ $c$ and circumradius $R$ of triangle $ABC.$",
+    "steps": [
+      "Let $G$ be the centroid, $H$ be the orthocenter, and $F$ be the midpoint of $\bar{GH}$.",
+      "Since $F$ is the midpoint of $\bar{GH}$, $F$ divides $\bar{GH}$ in the ratio 2:1.",
+      "Using the properties of the centroid and orthocenter, we know $G$ divides $\bar{AH}$ in the ratio 2:1 and $\bar{BH}$ in the ratio 2:1.",
+      "Given $F$ is the midpoint of $\bar{GH}$, we can use the fact that $AF = \frac{2}{3}AH$ and $AF = \frac{2}{3}BH$.",
+      "We know that $AH = 2R \frac{\text{sin}(\text{B})}{\text{sin}(\text{A})}$ and $BH = 2R \frac{\text{sin}(\text{A})}{\text{sin}(\text{B})}$.",
+      "Using the properties of the centroid and the fact that $G$ divides $\bar{AH}$ and $\bar{BH}$ in the ratio 2:1, we can express $AF^2 + BF^2 + CF^2$ in terms of $a$, $b$, $c$, and $R$."
+    ],
+    "source": "frozen40_closed_baseline_traces.jsonl",
+    "label_status": "unreviewed",
+    "trace_validity": null,
+    "error_location": null,
+    "error_type": null,
+    "recovery_action": null,
+    "annotation_note": "",
+    "reviewer": null
+  },
+  {
+    "benchmark_id": "test/precalculus/1146.json",
+    "problem": "There exist constants $a$, $b$, $c$, and $d$ such that\n\\[(\\sin x)^7 = a \\sin 7x + b \\sin 5x + c \\sin 3x + d \\sin x\\]for all angles $x$.  Find $d$.",
+    "steps": [
+      "First, we use the multiple angle formula for sine to expand \\\\(\\sin 7x\\\\).",
+      "Using the formula, we get \\\\(\\sin 7x = 7\\sin x - 56\\sin^3 x + 112\\sin^5 x - 64\\sin^7 x\\\\).",
+      "Next, we compare the coefficients of the powers of \\(\\sin x\\) on both sides of the equation \\\\(\\sin^7 x = a \\sin 7x + b \\sin 5x + c \\sin 3x + d \\sin x\\\\).",
+      "From the expansion, we see that the coefficient of \\(\\sin^7 x\\) is \\\\( -64 \\\\) on the right side.",
+      "Therefore, the coefficient of \\(\\sin^7 x\\) on the left side must also be \\\\( -64 \\\\) to satisfy the equation.",
+      "Since the coefficient of \\(\\sin^7 x\\) on the right side is \\\\( a \\\\) and it is given as \\\\( -64 \\\\) from the expansion, we conclude that \\\\( a = -64 \\\\) and \\\\( d = -64 \\\\) because the only term involving \\(\\sin^7 x\\) is \\\\( -64 \\sin^7 x \\\\) on the right side."
+    ],
+    "source": "frozen40_closed_baseline_traces.jsonl",
+    "label_status": "unreviewed",
+    "trace_validity": null,
+    "error_location": null,
+    "error_type": null,
+    "recovery_action": null,
+    "annotation_note": "",
+    "reviewer": null
+  }
+]
