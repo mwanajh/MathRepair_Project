@@ -19,10 +19,15 @@ class ExpansionTracePoolTest(unittest.TestCase):
         self.assertEqual(self.pool["evaluation_problems"], len(self.evaluation))
         self.assertEqual(self.pool["unlabeled_training_candidates"], len(self.candidates))
         self.assertGreater(self.pool["unique_real_problems"], 0)
-        self.assertLess(self.pool["unique_real_problems"], TARGET_MIN)
+        self.assertGreaterEqual(
+            self.pool["unique_real_problems"],
+            TARGET_MIN,
+            "expansion pool is below the target of 200 unique problems",
+        )
         self.assertEqual(
             self.pool["shortfall_to_target_min"],
-            TARGET_MIN - self.pool["unique_real_problems"],
+            0,
+            "expansion pool still reports a shortfall to the target of 200",
         )
 
     def test_problem_texts_do_not_cross_the_split(self):
