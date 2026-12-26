@@ -1,0 +1,731 @@
+{
+  "generated_utc": "2026-12-02T10:45:43.824231+00:00",
+  "experiment": "hand_labeled_classical_verifier",
+  "seed": 42,
+  "dataset": {
+    "example_count": 178,
+    "evaluation_problems_held_out": 22,
+    "error_type_counts": {
+      "VALID_NO_REPAIR": 123,
+      "algebraic_transformation_error": 5,
+      "arithmetic_error": 3,
+      "sign_error": 3,
+      "incomplete_solution": 20,
+      "semantic_interpretation_error": 11,
+      "logical_inference_error": 13
+    },
+    "absent_error_types": [
+      "missing_assumption",
+      "dependency_error"
+    ]
+  },
+  "split": {
+    "train": {
+      "count": 130,
+      "problem_keys": [
+        "0098896268f2321605526cb9e856ba123c9f55e47426cc5dab3323d607d9534a",
+        "00a3199ef2986ccbdeb71d8b8d4f0606c0ffcc2ecdb8e15bd7698decd5c2b43b",
+        "02e5c20533d382b17376212d8991a38bef569cc8bfecc3d7c029d5553bee4ae7",
+        "03b9d73dfde89405aff7bfd1c9e4527ab9dc1aaf174797af61efb431f34896cd",
+        "0462e29b67bec96da29faf89f7e6bef30f37d53a88e11b4ea02e725966ef72e9",
+        "05d3aef6e4d910a06f4f52c30a2894405a8a95cd792a6c0c603b071f4c7294a3",
+        "1080dae7348eaadb4c8286ab08e0b781d0170a45bfeec53267a7bff751629d9a",
+        "18b0bd36e5a2c3d9f71d6cd5843df2c0fb0057877065b9e194161d3ac2efc2b1",
+        "1a9d4b4636a793fd1b16a765f8b62ea21ecb6548c9c8c9bc20f3a5b53064ca93",
+        "1b255cc58bcea214713553a4dd918c6ed172f14567ed183d82a8926ed27492e4",
+        "1e211bedc237e6f84de77c2496a913bb0c83b69932993735558c19fc4b8c19d9",
+        "1e5ae42eb2692223a70b556e72e7cd738684600a82e7ff0c0e34a05f6e45c076",
+        "223a2c446bb69207ddfa1a7e96107c6f3f248238d611e554bf29fc1a64acaa2d",
+        "25013d5e168c28fffb7d4d6966b50b6f23bf0e6ec806b13d20e57f9314bf2808",
+        "2529e1c7069e8befc56074f49bf4336f2f3840387b98aca5568cf54b72ec0de2",
+        "26822f78db0f35b6d7887a2bf5393cbb722b46e258c6ab99574af266631c2be1",
+        "287dcf851eee1897f3dc12cc9233820f402b41a782059ac234bb1af815950ad5",
+        "2dc034b9a0fc4cf3c6d3e48d58b96bcf7e4a3d1efd2fcb1f265d6a64990e5faa",
+        "2ed75e617d0c756c81021501b2b5b65fbf497ce31347eac202d63f861b95b7cf",
+        "2f51f3c7a88c061fa64fb292d3d5497bab7da33eaaee7a250a01c1df8065977e",
+        "2f77d7601a5472d3af526b459f9403b1991eaebff5ca3f90acb776314f9acade",
+        "307d01a69173341dc2ee811482b555ca11aa5352d4b7ef24c878eb0a96050303",
+        "3113746804c0ad6015fc93a62af5422383d7d7e86a5bb17e39e82b16cb265dd0",
+        "3243160e95b51437f92236a1d4782d9cdaa650ea966777d46f5216896ec5bc14",
+        "35a0e7ed814677f92f1268c36b0fff0fcfa92e5806b23cc1200861bff07d354d",
+        "3c87ce016c51f3dbc98167e9189edec8dbb58f5c37d8ca92b67b81b2223be711",
+        "3fa3027da36c86a3dba4fd80387c9afe1a85f41b54e2799457f9262e7e7c0847",
+        "4369bc74459750c139c281ce2ad2743246d8189fc509142ac0e46dab28ad9928",
+        "4386a73316ec1f406025b9ebd111d891f0905b59e0098670c0b996a5827e5dc4",
+        "43d4abe3011e04a8c3503b75b853cb7e452c1a19c18ddd9134ba54a9248d4a04",
+        "475ca87c92f746c1ecb9334917be3f9d26272a3b079a1bc1a732b6dfe12e617e",
+        "48e7ac0f8a0b9c0fdd6cb1180dd03060930dda4d5e119cc8c70699381a63a146",
+        "4a72ce2205d825f2ae45a6066781739ac1b1e5ae199435a64dfb1b9833d6ca3a",
+        "4b573340b97ead05f142bcf2c50e6b5033b5e925e7144f09081e4f2f63b3e7da",
+        "4ce4984045e64e39bf04bb39eea5d81d67b7c3c35cebd1a9ff86b8300c0e723f",
+        "4dc6d5040451dea4433336c6f2d6a6709544522f2b5502f9bfaffb203ada4c90",
+        "4e56c9abc647b6b6fae6e7d461be27d57e9b752a7e84dea407daa2b5b641de4d",
+        "4f5e394f4cc75ed5e7069caaad43f52b72fc3cdb888c50f70d5e6acae72b3e13",
+        "503e55f932b392e7bfa584b18d090a8e64c2785b403ff0119708c4a56c6ccb13",
+        "54e8dfaf6f8652e8b82c0b1862f85d33e867d9994f6c669463c11dbd8819a4d2",
+        "56e7514166a112d448574f47d4175293f46680345a81a4569eb4183427b7dbdb",
+        "575a387f220ee3351ef07e225d978db42aca8e6b216936132b38e1dcf55d1981",
+        "576304316a9e5e55f861a68603ffdc422d762762ae14c13bae719d3913783a32",
+        "57c25ae849d972bd1c994ecbec43ad774b62e3e9010353874e11b2aa7f53f47c",
+        "59d7e4369f1cfc399a39b59e68b75939b106cb766d48bcbd1bc6f48513e92cf0",
+        "5f86a7a8e701d488659b4406e71c41b28f289076de0f1675e37d89e0e64cedb0",
+        "6289c8329bb913916e09215ccbcc7438b3271c76f75bce43aea511e8b7de5f5d",
+        "62cf7f862967edc4114edbf24837be105c114a2a5cd1ddf53a43381f5f9f98ad",
+        "64de1aaeaa82ff012a5c243e23aced21a5fb4a0d83fc7b889204de5654a89b11",
+        "65d9ab03398e567d37ee052556eb8c0442668c8c992c0ea6634f9aa08840eaec",
+        "673c17df0ef3f25725c6912dd4e77a02987b0c0fa8209e0dbfe48915fede35b7",
+        "694836a4d8e87cf593a8fc3b1f8108d5b46ff027553ec6dad21162e984823da7",
+        "6aae7b1d4ba11b6df595379ff24630b0c782991d4c685923995cd191ba8f56e0",
+        "6c07139e40789182bf68e6653f46f2b033e42b1a1ad4b9b61c370e96f1f572c1",
+        "6c33165bac5ee7b1047721f5d083a1763abe619056594f01cd58abd4fd1590d3",
+        "702b76f0dda2547e808d40a67f2ad5fbc7864ad0539610311436049260a2d540",
+        "704395d40d0edda59bb31b8fccbe81860777267c2f3b1ca57f65ff97065a66b3",
+        "71a4165e867850d437d27dfbf71842ebd0ad4de4f2bfba598ec7aec14a09829b",
+        "73b3e02559d23e57ca0829d1af2b5f6007cf562f1dd67468c42331db1f1a87eb",
+        "76d355c9a0888444ce12cc0c45a6ad51d812012ff84e0ac104febc01b4b1e309",
+        "77d29d4615161c94ffdfef377625666924b7be154d88d2fcdd2a8f848798958d",
+        "78bc22f00ff4efdf9f74a0a44a22074d0d9c3ece3a8fbddf27170e929b750288",
+        "7a164681f112931fb5a7a82b93cbbd41e78c31421922cc0417f4de58e60d7d0f",
+        "7be96bde96b37e6bc5897b3ce157e71d1490ac71b04906e7374355abd71e5f4e",
+        "7eeb8da94f82c913277a38a2a5b1b5719d4c76ba4b55e88e44ce1d336f56aac5",
+        "7ff5a238cc2061b50cb175b71ee4895bdf6ca6e26df3c529ce3904efb84cdeb7",
+        "807b3981d2b68d45dcbc4d6573319e4a612184c4bdd0706e43b419732902ded1",
+        "81165787a5ec50879cc7e1761b1db1ea4048e687dabfd3ebfc64eed60e80022b",
+        "81a82a15e95e0578512d9659eb394d0b82102045927a974a40c7c3c0299f7013",
+        "8203276f64fe179f90b0046fa395dcc7212596bf42bf4819df3b88b9ee8ee353",
+        "8440d736ddbcd4ba19d4808bb6daa96a9bf7cd5e0374a6036ef70a1df34c6884",
+        "85f2ea0058b5110e63cb0bd54ab371adf35dd2709941dbfe43f8f4114aeb6279",
+        "863cf92a37ccc34355719375defe18e2bb170d833fe18320157c3911b5a9a485",
+        "87a59fddb1f8a5b60db1c82c9d2cf66a76a0d7ca2f05f4830dd4b7385d74c2d0",
+        "8a8845348aa6222bf259edfb5522a15b86e868bfa40094ccfc54dd74e2103f41",
+        "8c98e6113d301be60dd9a52b5ae116d3545d10414d48c960fa8a55675541bac5",
+        "8fb0aa691fd3a482a197b426106e47f9514eb0886129f934b4f7219d0cf01bd5",
+        "932639cf9bb88934ca54a2c83c20b3277e6171de92e07dec265004e3f660aa3c",
+        "93e0f1238997c5a872c484d1d7e2ae511999c3df9a5017c79e4dd37d4a856065",
+        "94d2c78441c8b6726ea257b8eb29c83a98ea37c90ca7bd128bf9bc0d92719d1e",
+        "9774bf3ebd031cfbd5f7cee845e393a6c2393bd0fe8a88052ba6dda1ece6c881",
+        "98ab921514ab52a1fcebef4cb88d2a2f6f22145687d51d7d2482afcf4d2ca44f",
+        "9987321736fe3840a7f8c510a8418a4a65d773fb1b4b5a56716985c915a9931b",
+        "9a353d14cc6fd451c17fee517a01fa57feb3354e942f4c85ddc0486dd10beb75",
+        "a189e6c8590a2ddcd2c15daafc0d00fb52a7586c0809c8488296b612693d8312",
+        "a1bd2c32cada4f8570f42a18fb7e2b5b2fe75f0828f63b41f2e7475dbfe09cb0",
+        "a4c1f713881fa390e34ca05851ba8f5397a39d0756ef24d616e9e8b2133ab983",
+        "a54c958016b9b97a4a91fd5871ff40306153d63a0274674992f2bc7fa25aaae4",
+        "ae8c5ee153ef7244f7f0709f62844c35b74f9eb9fef4acedadf40ea31ea46d86",
+        "aea558d1ddd40d9c29938d96109ca543b8804ca00d0ed886bab653122cd7ff41",
+        "b08490c7fb79143fe6a1f503238c9658da6fdb63d79a0affec51af9ef30248e5",
+        "b1292d034f13bd2c8a2424606be13804a48f3bb9d9b3ff8f59d87967b169241a",
+        "b1eb7e1de3adb08eae444549ee783f0f994a91c0eeb3b3a6b0f5da666be2ac61",
+        "b22fd3cf874129a402c1481d9bd33e3b7548dc5faed49ce616c12ecc1c33c655",
+        "b2e406f3947c5bb2c02f0c46931caa000022882b20d00504f30ce08ad9576e89",
+        "b95e9c3b7739c193e3b5cc904794da4ede27d996f4a7f86ac270a7c9ae1df1dd",
+        "b9a9d01198d936b06d2255d5ae6559def23a6285688cc1f1402962680b6bd102",
+        "bb1d859baf66c7081991e78318d3022fb4cebc8b28359877a7b9ef0d3796430e",
+        "bb36a78a70413b5fa4c4ce8a7c0fa710bbf07bff57672d3caef2d66d1a9dddea",
+        "c2701cd0da25e8b9529ecad71f0b52cded05de09150b2554167a1c7ba0c8656e",
+        "c35618ea2516401c96d246b4394ed8272a36c8e1f7ed3b20c5d8851188d65ac0",
+        "c674a8fd817a0de0c361bdf4c3dcc0411a502f3ec7a8fff23ce3e7410e1c7a4f",
+        "ca184eaca255e5e7de4149a7008e018b737cfe56e8791f7c6fcdf73ed9b37275",
+        "cd0ead4489f6a06eecfda7b50891c6b86d0fd3e55889bd0712550cca58410165",
+        "cdcade354094216b459955020be612f1bd3e845a6364aa5380f5feb661856d5b",
+        "d1c2d5bb55fe2f951728f2b59e8ab38ac1834c82964c1a94935f59e17d8189cc",
+        "d73410372272bc53f7aea4a01b928b86be08b970b1740a1795a681ac2ae19d4c",
+        "db6f3209dab298cf68ea4af19b7bbb53831a885ffa7d736f21dc9af2e2507be7",
+        "dd33d15782b7f75236f5c335c9797d10d7f858de483d5fc5880afba5dddd53a5",
+        "e079db61dec172c0bc697c8ee6577977dc7ecee4f258bd61e85ed54c7ec4811a",
+        "e1260b17ec8ad5d73cfd75bbce09278e35084846df78e2962c2fce7a1c02b75f",
+        "e4a3154b2cbb6605e8d693100060f693fe11302fb21e9c16bec35a4f38a1cf03",
+        "e63d49eb509fa7de783dc9f6366d47b13a71f9552bd93f741f613bc5155a4d21",
+        "e70587774495117d96e2c2382d60f8b413351d22a7a608d7403b664e24936046",
+        "e812ab09688ec5f07d40eec2f3e5b3ab150718aebfbf0386c8dbd630307d745d",
+        "eb204ac4da7dfdbf13423b6172f1d58f55c2cd23d72d3f182e3ab7272625ef34",
+        "eb4d0dbde3525efc84d5fb3e79fa8ed81464895b4116ad0d5b20552152e878c8",
+        "ed138e210d1587a68ce5d6b463edf91b3a157da13c00836587898ba387b13e5a",
+        "f0ab67924bda0cea5f3e3ac20fb47d384ac2bb4595a12be21269e3fb2756e0a3",
+        "f2720c340cef51c6dae30c6b7504290080bef710f8e0340e2f0b5041a4d83908",
+        "f3f6c57bacfe1cc25f1c4e84b5ba21cc0e2633aae80f3e0dd80e02aebaa9bd08",
+        "f720e0b1f1dd11513eaa09446fc514e2e7c8cfdb6443dc44c675176fcf9508e3",
+        "f81d7620bcad574aab186a48cf7ca9668abf595cf2bc8a9e683bc43acfb4d118",
+        "f87bdee31aa020a88ae893a8a240b79e8413a6ea0a6a0a964e91fb40102d04d4",
+        "f9b0baa27c878b2fce8ebe4de1a520a7bad7d9028e0e3c453ccecac51d443e36",
+        "fa588bff21b6879873811b53a80bbac73585e062073b618ba8b4efa2babf062b",
+        "fb656960100f9f60d4f1ba124abbcc502d6e566866cc7b07ea31f216b8cf2903",
+        "fb6d618c12ba600d8bcec199b3b5325b55a21c85640d0bb6e05a8103260ea34d",
+        "fc33affe0f6df3abf286e8dd6bd990f6170373b0080a30331f3389d90a10cfa5",
+        "fc6c21ecdcc19b8e5e77744b2a386f446e397539a0d17d1483a9e155bdb5fb65"
+      ],
+      "error_type_counts": {
+        "VALID_NO_REPAIR": 87,
+        "algebraic_transformation_error": 3,
+        "arithmetic_error": 1,
+        "incomplete_solution": 18,
+        "logical_inference_error": 11,
+        "semantic_interpretation_error": 9,
+        "sign_error": 1
+      }
+    },
+    "dev": {
+      "count": 24,
+      "problem_keys": [
+        "211106d5b53e6f915c7a443a61d273adb3669b7054370d36adb7e7090a1aa58d",
+        "27b0a02206fa076c7141196a495d0337fa46f007053793efb76e00b2bd76c176",
+        "2b802486ea16444b08d5de8ce97dfff388efaa5c9214c156028d7056b0ec31b1",
+        "3b89403a3902d1f1f9f012a3257b0deb66087b55703d8b18b65bf9527d7f924b",
+        "485c86d6275d35ec8cadccea7a069bbae24a51955c621db761379a266365286e",
+        "4d1a06e311d38a51e3fe0b5d0b455e1462546743abef9c7846191552f5179832",
+        "585d94952ac34ef743b3b8774d0d633d3307cb26209c9a546cb2a212c61eaca3",
+        "60e13b889fc18f6f3058eaa6d84f456f03744ca7fca60b957de7ff1668feda44",
+        "645e1392367e632053fce83212e3b847e351c2e2fbf68543a5bda3688ea8d71b",
+        "76b344b325107e98a16dfd4e8c7ae8ab777a689aa9856f63f2e71e9990a24673",
+        "7cfdde768100741bf32281e66fac934f2386b36dcf636e3efd80a9dde2500d7d",
+        "8a53bb56dfd2213dc5126831525b4f618732ee3b810d283fce220811f766216f",
+        "92c7fd84c5c5da38ba2c72b053a51bfdb760c43bfc2a8290053698c5baec4c2d",
+        "a4a6737fb0fd700b7ca5ce32939b08c17935cffcef877c8cf4abc58ad02c4b2c",
+        "aeabe49cc15897fdf9d5b612105f3b4ddf0e4efa8265acacb6d6b292101e68d0",
+        "c914a6a7c5e8a1e2a243994f0861b46dd0774aa6a0542f55bdfe6604893dd798",
+        "cb915a9920a68d31815e83480bc5666b0bec345d6461f2094aa88599e8390172",
+        "e5f127fe2369791c763d3f4710f29db3b64c838af9a19fbb14f62993cc654424",
+        "ead41eafc858427bcad02eb07bce9598648c3a1a7c3f4451db9456f6c57de697",
+        "ec7b5ce98bcf3e5faf0cc48b42649293df479e306d2391367220e22d21e135b7",
+        "ed60e413315f2c574ba962ddfe61b5cb5fc0e08edb12b2024641b1652fb58389",
+        "eda835525e8ae6b204b71bb7d03763bc32c6d535f2fe6ba5cfd264e0319fe59a",
+        "f6adcbd794f56b010bdd6f1912e358f614b8d0927d13e01a63cbf915ca4adff4",
+        "fdfb5d455880149c9f56d7c767c2ea9e6254cbea2923da07791c851c9bf94484"
+      ],
+      "error_type_counts": {
+        "VALID_NO_REPAIR": 18,
+        "algebraic_transformation_error": 1,
+        "arithmetic_error": 1,
+        "incomplete_solution": 1,
+        "logical_inference_error": 1,
+        "semantic_interpretation_error": 1,
+        "sign_error": 1
+      }
+    },
+    "test": {
+      "count": 24,
+      "problem_keys": [
+        "05cdbb40358cee35b1a29fff157428ef300f45a03b2e216a0dd9adeff7e2df91",
+        "0af5aae6695f200a6989e5c12adf1b8180db2cdb2e46c9ab7c9a5c3d616acf66",
+        "0c2cef94ab9e2132debb0338dfe0938d0d1079e009b91a41e894c4bc0375f55f",
+        "0f5abc72b9fa446f100254780257a6f8a77278824580425f8e80662fd8ccc531",
+        "114ae1aa5a8f6341411368e267e278f1bf282f3b9da6fcaec7e1b631b11690c2",
+        "2e294b88df68ee1b560bdcb35f3e628bc8a387e0b7ec5b19b7c97c0d3fd7f9e7",
+        "3bd8e52001da1f8ca164b2ec95d808203812f07cdb6fa6be24e70593d906b03f",
+        "46d56c8ec682f6c28abdc801fcc9ed0c8b55e3f8a312c9561489b1084071556c",
+        "5263d87de9fe5a6be188dcf2c82f376b6067661260b72046645f38b5e2bf5227",
+        "57288f86067f54b7a9ec9cb62051a331902b729d1132500227ce821a9d08a182",
+        "594c727af41229ed9aaa6363137776ea1aded711b1f261f1e28e94d21e9d79e1",
+        "6da3ec75d78696260328b603604c31f4f215f4ab7694f00cb16251783adda057",
+        "6fe2e2849ac3c31a869dcf00449474e2ef9eda8953067f361201b8861d0b5fec",
+        "76753ff3c3e2587f77c463c0d5f201f977712207eb10b7bf4bfc077966079a1b",
+        "83595f93744002f07e12e98d5211fbc65b8d570130f608b87efa07ea63bc864e",
+        "86c21740198b847e189f2f42efbab62f5fe7d6bbf4b06d8b9024805fcfe00e9b",
+        "8fd9b2ca861d8009306d2cea1cac113779f630774b03f91852485c6a058189ac",
+        "aa1cdbcaffc5170688e68754c629e1b6c1d39c2f55fc68cbd3d293a043473933",
+        "b344621d228d9e5ad9ecba1f27ed8002112a99dece28a52e0aee6521bd3b55cc",
+        "b3eb967fd825286bc463bf40a03ce96683d19914fab7a0b630e2e54418a9064c",
+        "bcdbf64aeb677882c5f3c87e36277b6caefafbcebe2bd292df758ffcf69487b6",
+        "d0738850e9db56868cde56caa679cc65c390de4f581ed2783869bfaca45a951c",
+        "edc55bb81bed6672a1d9b20c99d50c112563badfcac6384f64fef98d8303af95",
+        "ffe1f73fea5f0d03c7b8be5fd80a0cdd3984fe63ef74a43d08eaa2f968af35dd"
+      ],
+      "error_type_counts": {
+        "VALID_NO_REPAIR": 18,
+        "algebraic_transformation_error": 1,
+        "arithmetic_error": 1,
+        "incomplete_solution": 1,
+        "logical_inference_error": 1,
+        "semantic_interpretation_error": 1,
+        "sign_error": 1
+      }
+    }
+  },
+  "models": {
+    "tfidf_logistic_regression": {
+      "location_threshold_selected_on_dev": 0.25,
+      "dev_metrics": {
+        "example_count": 24,
+        "valid_count": 18,
+        "invalid_count": 6,
+        "repair_trigger_true_positives": 5,
+        "repair_trigger_false_positives": 9,
+        "repair_trigger_false_negatives": 1,
+        "repair_trigger_true_negatives": 9,
+        "repair_trigger_precision": 0.35714285714285715,
+        "repair_trigger_recall": 0.8333333333333334,
+        "false_positive_repair_rate": 0.5,
+        "error_location_accuracy": 0.3333333333333333,
+        "error_location_f1": 0.2,
+        "error_type_macro_f1": 0.08624338624338625,
+        "error_type_macro_f1_present_classes": 0.1108843537414966
+      },
+      "test_metrics": {
+        "example_count": 24,
+        "valid_count": 18,
+        "invalid_count": 6,
+        "repair_trigger_true_positives": 6,
+        "repair_trigger_false_positives": 11,
+        "repair_trigger_false_negatives": 0,
+        "repair_trigger_true_negatives": 7,
+        "repair_trigger_precision": 0.35294117647058826,
+        "repair_trigger_recall": 1.0,
+        "false_positive_repair_rate": 0.6111111111111112,
+        "error_location_accuracy": 0.3333333333333333,
+        "error_location_f1": 0.1739130434782609,
+        "error_type_macro_f1": 0.18640522875816995,
+        "error_type_macro_f1_present_classes": 0.2396638655462185
+      },
+      "test_predictions": [
+        {
+          "example_id": "hand:0011",
+          "problem": "(x - 2)/3 + (x + 1)/4 = 5",
+          "expected_location": null,
+          "predicted_location": null,
+          "expected_type": "VALID_NO_REPAIR",
+          "predicted_type": "VALID_NO_REPAIR"
+        },
+        {
+          "example_id": "hand:0120",
+          "problem": "One pipe fills a tank in 6 hours. A second pipe fills the same tank in 3 hours. How many hours do the two pipes take to fill the tank together?",
+          "expected_location": null,
+          "predicted_location": "n2",
+          "expected_type": "VALID_NO_REPAIR",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "hand:0141",
+          "problem": "What is the absolute value of -6 minus 4?",
+          "expected_location": null,
+          "predicted_location": "n3",
+          "expected_type": "VALID_NO_REPAIR",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "hand:0097",
+          "problem": "Four workers finish a job in 6 days. How many days do eight workers take to finish the same job if they work at the same rate?",
+          "expected_location": null,
+          "predicted_location": "n4",
+          "expected_type": "VALID_NO_REPAIR",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "hand:0079",
+          "problem": "A tank is 50 centimeters long, 40 centimeters wide, and 20 centimeters deep. How many liters of water does it hold when full? One liter is 1000 cubic centimeters.",
+          "expected_location": null,
+          "predicted_location": null,
+          "expected_type": "VALID_NO_REPAIR",
+          "predicted_type": "VALID_NO_REPAIR"
+        },
+        {
+          "example_id": "hand:0019",
+          "problem": "17(3x - 11) - 5(2x + 7) = 4(7x - 13) + 19",
+          "expected_location": null,
+          "predicted_location": null,
+          "expected_type": "VALID_NO_REPAIR",
+          "predicted_type": "VALID_NO_REPAIR"
+        },
+        {
+          "example_id": "hand:0128",
+          "problem": "The first three terms of a geometric sequence are 3, 6, and 12. What is the fifth term?",
+          "expected_location": null,
+          "predicted_location": "n3",
+          "expected_type": "VALID_NO_REPAIR",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "hand:0161",
+          "problem": "What is the sum of the interior angles of a quadrilateral, in degrees?",
+          "expected_location": null,
+          "predicted_location": "n2",
+          "expected_type": "VALID_NO_REPAIR",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "hand:0146",
+          "problem": "What is the mean of the numbers 4, 8, 10, and 14?",
+          "expected_location": null,
+          "predicted_location": "n3",
+          "expected_type": "VALID_NO_REPAIR",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "hand:0104",
+          "problem": "How many faces does a triangular prism have?",
+          "expected_location": null,
+          "predicted_location": "n3",
+          "expected_type": "VALID_NO_REPAIR",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "hand:0098",
+          "problem": "From 6 students, a president and a secretary are chosen. The same student cannot hold both jobs. How many ways can the two jobs be filled?",
+          "expected_location": null,
+          "predicted_location": "n5",
+          "expected_type": "VALID_NO_REPAIR",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "hand:0024",
+          "problem": "3(2(x - 1) + 5) = 27",
+          "expected_location": null,
+          "predicted_location": null,
+          "expected_type": "VALID_NO_REPAIR",
+          "predicted_type": "VALID_NO_REPAIR"
+        },
+        {
+          "example_id": "hand:0034",
+          "problem": "5(x + 4) = 45",
+          "expected_location": null,
+          "predicted_location": null,
+          "expected_type": "VALID_NO_REPAIR",
+          "predicted_type": "VALID_NO_REPAIR"
+        },
+        {
+          "example_id": "hand:0110",
+          "problem": "How many weeks are in 91 days?",
+          "expected_location": null,
+          "predicted_location": "n3",
+          "expected_type": "VALID_NO_REPAIR",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "hand:0036",
+          "problem": "6(x + 1) - 2(2x - 5) = 3(x + 4)",
+          "expected_location": null,
+          "predicted_location": null,
+          "expected_type": "VALID_NO_REPAIR",
+          "predicted_type": "VALID_NO_REPAIR"
+        },
+        {
+          "example_id": "hand:0056",
+          "problem": "A fair coin is flipped three times. What is the probability of getting exactly two heads?",
+          "expected_location": null,
+          "predicted_location": "n3",
+          "expected_type": "VALID_NO_REPAIR",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "hand:0080",
+          "problem": "A tank is two thirds full and contains 18 liters. What is its full capacity in liters?",
+          "expected_location": null,
+          "predicted_location": "n2",
+          "expected_type": "VALID_NO_REPAIR",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "hand:0171",
+          "problem": "Which is larger, 2 to the power 5 or 5 to the power 2?",
+          "expected_location": null,
+          "predicted_location": null,
+          "expected_type": "VALID_NO_REPAIR",
+          "predicted_type": "VALID_NO_REPAIR"
+        },
+        {
+          "example_id": "hand:0166",
+          "problem": "What is the value of 8 + 12 divided by 4 multiplied by 2?",
+          "expected_location": "n2",
+          "predicted_location": "n4",
+          "expected_type": "algebraic_transformation_error",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "hand:0037",
+          "problem": "7(2(3x - 5) + 4) - 5(x + 9) = 96",
+          "expected_location": "n12",
+          "predicted_location": "n12",
+          "expected_type": "arithmetic_error",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "hand:0073",
+          "problem": "A semicircle has a radius of 4 centimeters. What is its area in terms of pi?",
+          "expected_location": "n3",
+          "predicted_location": "n3",
+          "expected_type": "incomplete_solution",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "hand:0115",
+          "problem": "Let $G$ and $H$ denote the centroid and orthocenter of triangle $ABC,$ respectively. Let $F$ be the midpoint of $\\overline{GH}.$ Express $AF^2 + BF^2 + CF^2$ in terms of the side lengths $a,$ $b,$ $c$ and circumradius $R$ of triangle $ABC.$",
+          "expected_location": "n3",
+          "predicted_location": "n7",
+          "expected_type": "logical_inference_error",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "hand:0122",
+          "problem": "Solve the two equations separately and report both values of a. First equation: 6a = 18. Second equation: 6a + 4 = 16.",
+          "expected_location": "n4",
+          "predicted_location": "n3",
+          "expected_type": "semantic_interpretation_error",
+          "predicted_type": "semantic_interpretation_error"
+        },
+        {
+          "example_id": "hand:0119",
+          "problem": "One line is defined by \\[\\begin{pmatrix} 3 \\\\ -10 \\\\ 1 \\end{pmatrix} + t \\begin{pmatrix} 2 \\\\ -9 \\\\ -2 \\end{pmatrix}.\\]Another line is defined by \\[\\begin{pmatrix} -5 \\\\ -3 \\\\ 6 \\end{pmatrix} + u \\begin{pmatrix} 4 \\\\ -18 \\\\ -4 \\end{pmatrix}.\\]These two lines are parallel. Find the distance between these two lines.",
+          "expected_location": "n2",
+          "predicted_location": "n3",
+          "expected_type": "sign_error",
+          "predicted_type": "incomplete_solution"
+        }
+      ]
+    },
+    "tfidf_svd_logistic_regression": {
+      "location_threshold_selected_on_dev": 0.5,
+      "dev_metrics": {
+        "example_count": 24,
+        "valid_count": 18,
+        "invalid_count": 6,
+        "repair_trigger_true_positives": 5,
+        "repair_trigger_false_positives": 9,
+        "repair_trigger_false_negatives": 1,
+        "repair_trigger_true_negatives": 9,
+        "repair_trigger_precision": 0.35714285714285715,
+        "repair_trigger_recall": 0.8333333333333334,
+        "false_positive_repair_rate": 0.5,
+        "error_location_accuracy": 0.5,
+        "error_location_f1": 0.3,
+        "error_type_macro_f1": 0.08624338624338625,
+        "error_type_macro_f1_present_classes": 0.1108843537414966
+      },
+      "test_metrics": {
+        "example_count": 24,
+        "valid_count": 18,
+        "invalid_count": 6,
+        "repair_trigger_true_positives": 4,
+        "repair_trigger_false_positives": 11,
+        "repair_trigger_false_negatives": 2,
+        "repair_trigger_true_negatives": 7,
+        "repair_trigger_precision": 0.26666666666666666,
+        "repair_trigger_recall": 0.6666666666666666,
+        "false_positive_repair_rate": 0.6111111111111112,
+        "error_location_accuracy": 0.3333333333333333,
+        "error_location_f1": 0.19047619047619044,
+        "error_type_macro_f1": 0.16872427983539096,
+        "error_type_macro_f1_present_classes": 0.21693121693121695
+      },
+      "test_predictions": [
+        {
+          "example_id": "hand:0011",
+          "problem": "(x - 2)/3 + (x + 1)/4 = 5",
+          "expected_location": null,
+          "predicted_location": null,
+          "expected_type": "VALID_NO_REPAIR",
+          "predicted_type": "VALID_NO_REPAIR"
+        },
+        {
+          "example_id": "hand:0120",
+          "problem": "One pipe fills a tank in 6 hours. A second pipe fills the same tank in 3 hours. How many hours do the two pipes take to fill the tank together?",
+          "expected_location": null,
+          "predicted_location": "n2",
+          "expected_type": "VALID_NO_REPAIR",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "hand:0141",
+          "problem": "What is the absolute value of -6 minus 4?",
+          "expected_location": null,
+          "predicted_location": null,
+          "expected_type": "VALID_NO_REPAIR",
+          "predicted_type": "VALID_NO_REPAIR"
+        },
+        {
+          "example_id": "hand:0097",
+          "problem": "Four workers finish a job in 6 days. How many days do eight workers take to finish the same job if they work at the same rate?",
+          "expected_location": null,
+          "predicted_location": "n2",
+          "expected_type": "VALID_NO_REPAIR",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "hand:0079",
+          "problem": "A tank is 50 centimeters long, 40 centimeters wide, and 20 centimeters deep. How many liters of water does it hold when full? One liter is 1000 cubic centimeters.",
+          "expected_location": null,
+          "predicted_location": null,
+          "expected_type": "VALID_NO_REPAIR",
+          "predicted_type": "VALID_NO_REPAIR"
+        },
+        {
+          "example_id": "hand:0019",
+          "problem": "17(3x - 11) - 5(2x + 7) = 4(7x - 13) + 19",
+          "expected_location": null,
+          "predicted_location": null,
+          "expected_type": "VALID_NO_REPAIR",
+          "predicted_type": "VALID_NO_REPAIR"
+        },
+        {
+          "example_id": "hand:0128",
+          "problem": "The first three terms of a geometric sequence are 3, 6, and 12. What is the fifth term?",
+          "expected_location": null,
+          "predicted_location": "n2",
+          "expected_type": "VALID_NO_REPAIR",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "hand:0161",
+          "problem": "What is the sum of the interior angles of a quadrilateral, in degrees?",
+          "expected_location": null,
+          "predicted_location": "n2",
+          "expected_type": "VALID_NO_REPAIR",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "hand:0146",
+          "problem": "What is the mean of the numbers 4, 8, 10, and 14?",
+          "expected_location": null,
+          "predicted_location": "n3",
+          "expected_type": "VALID_NO_REPAIR",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "hand:0104",
+          "problem": "How many faces does a triangular prism have?",
+          "expected_location": null,
+          "predicted_location": "n2",
+          "expected_type": "VALID_NO_REPAIR",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "hand:0098",
+          "problem": "From 6 students, a president and a secretary are chosen. The same student cannot hold both jobs. How many ways can the two jobs be filled?",
+          "expected_location": null,
+          "predicted_location": "n5",
+          "expected_type": "VALID_NO_REPAIR",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "hand:0024",
+          "problem": "3(2(x - 1) + 5) = 27",
+          "expected_location": null,
+          "predicted_location": null,
+          "expected_type": "VALID_NO_REPAIR",
+          "predicted_type": "VALID_NO_REPAIR"
+        },
+        {
+          "example_id": "hand:0034",
+          "problem": "5(x + 4) = 45",
+          "expected_location": null,
+          "predicted_location": null,
+          "expected_type": "VALID_NO_REPAIR",
+          "predicted_type": "VALID_NO_REPAIR"
+        },
+        {
+          "example_id": "hand:0110",
+          "problem": "How many weeks are in 91 days?",
+          "expected_location": null,
+          "predicted_location": "n3",
+          "expected_type": "VALID_NO_REPAIR",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "hand:0036",
+          "problem": "6(x + 1) - 2(2x - 5) = 3(x + 4)",
+          "expected_location": null,
+          "predicted_location": null,
+          "expected_type": "VALID_NO_REPAIR",
+          "predicted_type": "VALID_NO_REPAIR"
+        },
+        {
+          "example_id": "hand:0056",
+          "problem": "A fair coin is flipped three times. What is the probability of getting exactly two heads?",
+          "expected_location": null,
+          "predicted_location": "n5",
+          "expected_type": "VALID_NO_REPAIR",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "hand:0080",
+          "problem": "A tank is two thirds full and contains 18 liters. What is its full capacity in liters?",
+          "expected_location": null,
+          "predicted_location": "n2",
+          "expected_type": "VALID_NO_REPAIR",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "hand:0171",
+          "problem": "Which is larger, 2 to the power 5 or 5 to the power 2?",
+          "expected_location": null,
+          "predicted_location": "n2",
+          "expected_type": "VALID_NO_REPAIR",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "hand:0166",
+          "problem": "What is the value of 8 + 12 divided by 4 multiplied by 2?",
+          "expected_location": "n2",
+          "predicted_location": "n2",
+          "expected_type": "algebraic_transformation_error",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "hand:0037",
+          "problem": "7(2(3x - 5) + 4) - 5(x + 9) = 96",
+          "expected_location": "n12",
+          "predicted_location": null,
+          "expected_type": "arithmetic_error",
+          "predicted_type": "VALID_NO_REPAIR"
+        },
+        {
+          "example_id": "hand:0073",
+          "problem": "A semicircle has a radius of 4 centimeters. What is its area in terms of pi?",
+          "expected_location": "n3",
+          "predicted_location": null,
+          "expected_type": "incomplete_solution",
+          "predicted_type": "VALID_NO_REPAIR"
+        },
+        {
+          "example_id": "hand:0115",
+          "problem": "Let $G$ and $H$ denote the centroid and orthocenter of triangle $ABC,$ respectively. Let $F$ be the midpoint of $\\overline{GH}.$ Express $AF^2 + BF^2 + CF^2$ in terms of the side lengths $a,$ $b,$ $c$ and circumradius $R$ of triangle $ABC.$",
+          "expected_location": "n3",
+          "predicted_location": "n7",
+          "expected_type": "logical_inference_error",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "hand:0122",
+          "problem": "Solve the two equations separately and report both values of a. First equation: 6a = 18. Second equation: 6a + 4 = 16.",
+          "expected_location": "n4",
+          "predicted_location": "n4",
+          "expected_type": "semantic_interpretation_error",
+          "predicted_type": "semantic_interpretation_error"
+        },
+        {
+          "example_id": "hand:0119",
+          "problem": "One line is defined by \\[\\begin{pmatrix} 3 \\\\ -10 \\\\ 1 \\end{pmatrix} + t \\begin{pmatrix} 2 \\\\ -9 \\\\ -2 \\end{pmatrix}.\\]Another line is defined by \\[\\begin{pmatrix} -5 \\\\ -3 \\\\ 6 \\end{pmatrix} + u \\begin{pmatrix} 4 \\\\ -18 \\\\ -4 \\end{pmatrix}.\\]These two lines are parallel. Find the distance between these two lines.",
+          "expected_location": "n2",
+          "predicted_location": "n3",
+          "expected_type": "sign_error",
+          "predicted_type": "incomplete_solution"
+        }
+      ]
+    }
+  },
+  "symbolic_baseline_test": {
+    "example_count": 24,
+    "valid_count": 18,
+    "invalid_count": 6,
+    "repair_trigger_true_positives": 6,
+    "repair_trigger_false_positives": 18,
+    "repair_trigger_false_negatives": 0,
+    "repair_trigger_true_negatives": 0,
+    "repair_trigger_precision": 0.25,
+    "repair_trigger_recall": 1.0,
+    "false_positive_repair_rate": 1.0,
+    "error_location_accuracy": 0.3333333333333333,
+    "error_location_f1": 0.13333333333333333,
+    "error_type_macro_f1": 0.0,
+    "error_type_macro_f1_present_classes": 0.0
+  },
+  "repair_acceptance": {
+    "trained": false,
+    "reason": "Repair correctness and acceptance are null on the hand-labeled expansion traces. The 22 evaluation problems were not used."
+  },
+  "seven_b_lora": {
+    "trained": false,
+    "reason": "This computer has a 6 GB GPU and the installed PyTorch build is CPU-only, so a 7B LoRA fit was not started."
+  },
+  "gate_changed": false,
+  "math500_rerun": false,
+  "reference_answer_used_as_feature": false
+}

@@ -1,0 +1,410 @@
+{
+  "generated_utc": "2026-12-03T11:32:25.543221+00:00",
+  "experiment": "hand_labeled_verifier_heldout_22",
+  "trained_on_heldout_problems": false,
+  "example_count": 22,
+  "valid_count": 0,
+  "error_type_counts": {
+    "algebraic_transformation_error": 5,
+    "incomplete_solution": 5,
+    "semantic_interpretation_error": 6,
+    "logical_inference_error": 5,
+    "arithmetic_error": 1
+  },
+  "problem_keys": [
+    "0347a72d1cc2598f47983f0294e10c902e64cc5a81aecdf27508cf0e2eb16061",
+    "1445107cfa8ca3468f47d54173c762932baa97281a863b2520eaf0d7bf018708",
+    "2b4d8f6a9108a69a2162329d328e80c0b1501de59114db18d4bc179858fd9025",
+    "3239c4b65b8c3ab3e607afb5be62d368eee48ce59e65bffc468ec941e0d2b7ec",
+    "4389e079b34ce37d7c5cda8c8d5c45175adfc04c293e491cb0a1265c1d1afd30",
+    "4dd4782b3266fb22df06569b82f9fc244e8a01a739d1f9beb1ecaa59bcb22c8d",
+    "50232df3049bbe2a5bffe9f65c37afd706580d3f51eb578b4b6f092aa2990780",
+    "5d173ac798eec61b79a1e08ed1f99aef11b088da524572842699a1a44f6e7499",
+    "5d997285c052c4add2d87a364c661c4430cd26a07e55f357ce64ac7e7368ba40",
+    "a2cb5bf23bf4eb1c92e2bd655110fd88e27475fdc90005ce988455998375434e",
+    "a76c9a18b99806b410b90f550c6f52eef7ce7605ae337e9ad52221fa09037cfa",
+    "a896605b93d45d608a5725473b7ffd0e51e19a3a1bac7144dd1e3189d90bd72d",
+    "b65d96f7ce088a3e65f7f729515687ea1a0ebde39bc25a97219ddc38116052ba",
+    "b75da017a167efef2e16d818d8167b001de7d401086557bf55ade35e8082fdd6",
+    "b8fde77e07332e6c3ef0f8faef782ae31e69aa4bb5cce66d372efd539ae474a1",
+    "ca4a1f938560e6f981f11201f79c73a4bef8aad4243f6242caf788221f828a98",
+    "dfbf8ac4f92bfa63c8e430eccb8bc954169337d90889d761ee8cf34d46ca9d1b",
+    "e4af51ac0418610cf89a8336d6256008829abbff7650c3571afd20bf45f9228a",
+    "f17f53190ede9386b8d79804510b5db631a2221832595291c586fea441c7acfe",
+    "f7752a03c357839cfde53546c5f204034d092faca7c3f8eb34dd99f3c823343e",
+    "f8f6f795dec2ce4cc2bfcdccee6f2914a93189a5bcfa5caf2fbe936f4802ea8e",
+    "faa2191e75d38ae2818360df4b7759c6b7e20f50c38742209675fb31f63dc607"
+  ],
+  "models": {
+    "tfidf_logistic_regression": {
+      "metrics": {
+        "example_count": 22,
+        "valid_count": 0,
+        "invalid_count": 22,
+        "repair_trigger_true_positives": 22,
+        "repair_trigger_false_positives": 0,
+        "repair_trigger_false_negatives": 0,
+        "repair_trigger_true_negatives": 0,
+        "repair_trigger_precision": 1.0,
+        "repair_trigger_recall": 1.0,
+        "false_positive_repair_rate": null,
+        "error_location_accuracy": 0.2727272727272727,
+        "error_location_f1": 0.2727272727272727,
+        "error_type_macro_f1": 0.044444444444444446,
+        "error_type_macro_f1_present_classes": 0.08
+      },
+      "predictions": [
+        {
+          "example_id": "test/algebra/101.json",
+          "expected_location": "n2",
+          "predicted_location": "n2",
+          "expected_type": "algebraic_transformation_error",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "test/algebra/1031.json",
+          "expected_location": "n4",
+          "predicted_location": "n7",
+          "expected_type": "algebraic_transformation_error",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "test/algebra/1082.json",
+          "expected_location": "n2",
+          "predicted_location": "n2",
+          "expected_type": "algebraic_transformation_error",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "test/intermediate_algebra/102.json",
+          "expected_location": "n2",
+          "predicted_location": "n7",
+          "expected_type": "incomplete_solution",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "test/intermediate_algebra/1126.json",
+          "expected_location": "n4",
+          "predicted_location": "n7",
+          "expected_type": "semantic_interpretation_error",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "test/intermediate_algebra/1166.json",
+          "expected_location": "n2",
+          "predicted_location": "n7",
+          "expected_type": "algebraic_transformation_error",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "test/intermediate_algebra/117.json",
+          "expected_location": "n7",
+          "predicted_location": "n7",
+          "expected_type": "incomplete_solution",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "test/number_theory/1000.json",
+          "expected_location": "n5",
+          "predicted_location": "n7",
+          "expected_type": "logical_inference_error",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "test/number_theory/1002.json",
+          "expected_location": "n6",
+          "predicted_location": "n7",
+          "expected_type": "arithmetic_error",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "test/number_theory/1065.json",
+          "expected_location": "n3",
+          "predicted_location": "n7",
+          "expected_type": "semantic_interpretation_error",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "test/number_theory/109.json",
+          "expected_location": "n3",
+          "predicted_location": "n3",
+          "expected_type": "incomplete_solution",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "test/number_theory/1090.json",
+          "expected_location": "n3",
+          "predicted_location": "n7",
+          "expected_type": "logical_inference_error",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "test/geometry/1097.json",
+          "expected_location": "n4",
+          "predicted_location": "n7",
+          "expected_type": "logical_inference_error",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "test/geometry/1140.json",
+          "expected_location": "n3",
+          "predicted_location": "n2",
+          "expected_type": "algebraic_transformation_error",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "test/counting_and_probability/10.json",
+          "expected_location": "n4",
+          "predicted_location": "n7",
+          "expected_type": "semantic_interpretation_error",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "test/counting_and_probability/1009.json",
+          "expected_location": "n7",
+          "predicted_location": "n3",
+          "expected_type": "incomplete_solution",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "test/counting_and_probability/1014.json",
+          "expected_location": "n5",
+          "predicted_location": "n3",
+          "expected_type": "logical_inference_error",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "test/counting_and_probability/1114.json",
+          "expected_location": "n4",
+          "predicted_location": "n7",
+          "expected_type": "logical_inference_error",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "test/counting_and_probability/119.json",
+          "expected_location": "n2",
+          "predicted_location": "n2",
+          "expected_type": "incomplete_solution",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "test/prealgebra/1003.json",
+          "expected_location": "n2",
+          "predicted_location": "n7",
+          "expected_type": "semantic_interpretation_error",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "test/prealgebra/1044.json",
+          "expected_location": "n2",
+          "predicted_location": "n3",
+          "expected_type": "semantic_interpretation_error",
+          "predicted_type": "logical_inference_error"
+        },
+        {
+          "example_id": "test/precalculus/1199.json",
+          "expected_location": "n2",
+          "predicted_location": "n2",
+          "expected_type": "semantic_interpretation_error",
+          "predicted_type": "logical_inference_error"
+        }
+      ]
+    },
+    "tfidf_svd_logistic_regression": {
+      "metrics": {
+        "example_count": 22,
+        "valid_count": 0,
+        "invalid_count": 22,
+        "repair_trigger_true_positives": 22,
+        "repair_trigger_false_positives": 0,
+        "repair_trigger_false_negatives": 0,
+        "repair_trigger_true_negatives": 0,
+        "repair_trigger_precision": 1.0,
+        "repair_trigger_recall": 1.0,
+        "false_positive_repair_rate": null,
+        "error_location_accuracy": 0.4090909090909091,
+        "error_location_f1": 0.4090909090909091,
+        "error_type_macro_f1": 0.0411522633744856,
+        "error_type_macro_f1_present_classes": 0.07407407407407407
+      },
+      "predictions": [
+        {
+          "example_id": "test/algebra/101.json",
+          "expected_location": "n2",
+          "predicted_location": "n2",
+          "expected_type": "algebraic_transformation_error",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "test/algebra/1031.json",
+          "expected_location": "n4",
+          "predicted_location": "n7",
+          "expected_type": "algebraic_transformation_error",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "test/algebra/1082.json",
+          "expected_location": "n2",
+          "predicted_location": "n2",
+          "expected_type": "algebraic_transformation_error",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "test/intermediate_algebra/102.json",
+          "expected_location": "n2",
+          "predicted_location": "n2",
+          "expected_type": "incomplete_solution",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "test/intermediate_algebra/1126.json",
+          "expected_location": "n4",
+          "predicted_location": "n2",
+          "expected_type": "semantic_interpretation_error",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "test/intermediate_algebra/1166.json",
+          "expected_location": "n2",
+          "predicted_location": "n2",
+          "expected_type": "algebraic_transformation_error",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "test/intermediate_algebra/117.json",
+          "expected_location": "n7",
+          "predicted_location": "n7",
+          "expected_type": "incomplete_solution",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "test/number_theory/1000.json",
+          "expected_location": "n5",
+          "predicted_location": "n5",
+          "expected_type": "logical_inference_error",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "test/number_theory/1002.json",
+          "expected_location": "n6",
+          "predicted_location": "n7",
+          "expected_type": "arithmetic_error",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "test/number_theory/1065.json",
+          "expected_location": "n3",
+          "predicted_location": "n5",
+          "expected_type": "semantic_interpretation_error",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "test/number_theory/109.json",
+          "expected_location": "n3",
+          "predicted_location": "n4",
+          "expected_type": "incomplete_solution",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "test/number_theory/1090.json",
+          "expected_location": "n3",
+          "predicted_location": "n7",
+          "expected_type": "logical_inference_error",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "test/geometry/1097.json",
+          "expected_location": "n4",
+          "predicted_location": "n7",
+          "expected_type": "logical_inference_error",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "test/geometry/1140.json",
+          "expected_location": "n3",
+          "predicted_location": "n2",
+          "expected_type": "algebraic_transformation_error",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "test/counting_and_probability/10.json",
+          "expected_location": "n4",
+          "predicted_location": "n7",
+          "expected_type": "semantic_interpretation_error",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "test/counting_and_probability/1009.json",
+          "expected_location": "n7",
+          "predicted_location": "n4",
+          "expected_type": "incomplete_solution",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "test/counting_and_probability/1014.json",
+          "expected_location": "n5",
+          "predicted_location": "n3",
+          "expected_type": "logical_inference_error",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "test/counting_and_probability/1114.json",
+          "expected_location": "n4",
+          "predicted_location": "n2",
+          "expected_type": "logical_inference_error",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "test/counting_and_probability/119.json",
+          "expected_location": "n2",
+          "predicted_location": "n2",
+          "expected_type": "incomplete_solution",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "test/prealgebra/1003.json",
+          "expected_location": "n2",
+          "predicted_location": "n2",
+          "expected_type": "semantic_interpretation_error",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "test/prealgebra/1044.json",
+          "expected_location": "n2",
+          "predicted_location": "n3",
+          "expected_type": "semantic_interpretation_error",
+          "predicted_type": "incomplete_solution"
+        },
+        {
+          "example_id": "test/precalculus/1199.json",
+          "expected_location": "n2",
+          "predicted_location": "n2",
+          "expected_type": "semantic_interpretation_error",
+          "predicted_type": "incomplete_solution"
+        }
+      ]
+    }
+  },
+  "symbolic_baseline": {
+    "metrics": {
+      "example_count": 22,
+      "valid_count": 0,
+      "invalid_count": 22,
+      "repair_trigger_true_positives": 22,
+      "repair_trigger_false_positives": 0,
+      "repair_trigger_false_negatives": 0,
+      "repair_trigger_true_negatives": 0,
+      "repair_trigger_precision": 1.0,
+      "repair_trigger_recall": 1.0,
+      "false_positive_repair_rate": null,
+      "error_location_accuracy": 0.36363636363636365,
+      "error_location_f1": 0.36363636363636365,
+      "error_type_macro_f1": 0.0,
+      "error_type_macro_f1_present_classes": 0.0
+    }
+  },
+  "false_positive_rate_note": "All 22 held-out traces are invalid, so the false-positive rate on valid traces cannot be measured here.",
+  "repair_acceptance_scored": false,
+  "gate_changed": false,
+  "math500_rerun": false
+}
